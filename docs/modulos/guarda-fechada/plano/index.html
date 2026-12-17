@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Módulo Guarda fechada</title>
+<meta name="claude:search" content="Lição de uma página sobre o módulo de guarda fechada de jiu-jitsu para uma turma de 10 a 15 anos, com 60 aulas em três pilares: fundamentos, técnica e conexão. Mostra por que ensinar uma raspagem sem o fundamento falha, depois o plano aula a aula com objetivo e jogo de cada aula, termos e perguntas de revisão. É um plano de curso ou currículo de artes marciais.">
+<meta name="color-scheme" content="light">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Oxanium:wght@600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+:root{color-scheme:light;--bg:#FFFFFF;--sub:#F5F7F9;--strong:#1B2632;--ink:#263444;--muted:#4A5D72;--subtle:#677A8E;--line:#E3E8ED;--line2:#CBD3DB;
+--sandbg:#FCFAF7;--sandbd:#E6D5C1;--sandtx:#5B4630;--term:#5A4BD1;--termbg:#ECEAFB;--ok:#2F8A5B;--okbg:#E3F3EA;--bad:#B83A31;--badbg:#FBE6E3;--focus:#3767A8;
+--blue:#3767A8;--amber:#B87A12;--purple:#5A4BD1;--green:#2F8A5B;--teal:#0E7C86;--sand:#8A6A3F;--back:#C9A96E}
+*{box-sizing:border-box;min-width:0}
+html{background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Onest,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+main{max-width:760px;margin:0 auto;padding:40px 16px 80px}
+h1,h2,h3{color:var(--strong);letter-spacing:-0.03em;text-wrap:balance;line-height:1.2}
+h1{font-size:clamp(24px,3.4vw,30px);font-weight:700;margin:0 0 8px}
+h2{font-size:20px;font-weight:600;margin:6px 0 12px}
+.promise{color:var(--muted);margin:0 0 24px;font-size:17px}
+section{margin-top:44px}
+.sh{display:flex;align-items:center;gap:10px;font:600 12px/1 Oxanium,system-ui,sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--c)}
+.sh i{width:26px;height:26px;border-radius:4px;display:grid;place-items:center;background:color-mix(in srgb,var(--c) 12%,transparent)}
+.sh svg{width:16px;height:16px;stroke:var(--c);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.fig{border:1px solid var(--line);border-radius:4px;padding:12px;margin:16px 0;background:var(--bg)}
+.fig svg{display:block;width:100%;height:auto}
+.mono,.num{font-family:"JetBrains Mono",ui-monospace,monospace;font-variant-numeric:tabular-nums}
+.key{background:var(--sandbg);border:1px solid var(--sandbd);border-radius:4px;padding:14px 16px;margin:20px 0;color:var(--sandtx)}
+.key b{font-weight:600}
+.note{color:var(--subtle);font-size:14px}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:12px 0}
+th,td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--line)}
+th{font-weight:500;color:var(--muted);font-size:13px;border-bottom:1px solid var(--line2)}
+td:first-child{color:var(--strong);font-weight:500;white-space:nowrap}
+ol.steps,ul.steps{padding-left:20px}
+ol.steps li,ul.steps li{margin:6px 0}
+dl{margin:0}
+dt{color:var(--term);font-weight:600;margin-top:14px}
+dd{margin:2px 0 0}
+dd .avoid{color:var(--subtle);font-size:14px}
+.q{border:1px solid var(--line);border-radius:4px;padding:14px;margin:14px 0}
+.q p{margin:0 0 10px;color:var(--strong);font-weight:500}
+.q button{display:block;width:100%;text-align:left;font:inherit;font-size:15px;color:var(--ink);background:var(--bg);border:1px solid var(--line2);border-radius:4px;padding:10px 12px;margin:6px 0;cursor:pointer;min-height:44px}
+.q button:hover{background:var(--sub)}
+.q button:focus-visible,a:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+.q button.ok{background:var(--okbg);border-color:var(--ok);color:var(--ok)}
+.q button.bad{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+.q .why{display:none;margin-top:8px;font-size:15px;color:var(--muted)}
+.q.done .why{display:block}
+a{color:var(--blue)}
+.src li{margin:8px 0}
+.next{display:inline-block;font-size:12px;font-weight:500;color:var(--sandtx);background:var(--sandbg);border:1px solid var(--sandbd);border-radius:4px;padding:1px 6px;margin-left:6px}
+@media(max-width:600px){td:first-child{white-space:normal}table{font-size:14px}}
+@media print{.q .why{display:block}.q button{break-inside:avoid}section{break-inside:avoid-page}}
+.pill{display:inline-block;font-size:12px;font-weight:600;border-radius:4px;padding:1px 7px;color:#fff;background:var(--c)}
+details.wk{border:1px solid var(--line);border-radius:4px;margin:10px 0;background:var(--bg)}
+details.wk>summary{cursor:pointer;padding:12px 14px;min-height:44px;font-weight:600;color:var(--strong);list-style:none;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+details.wk>summary::-webkit-details-marker{display:none}
+details.wk>summary::after{content:"+";margin-left:auto;color:var(--subtle);font-weight:500}
+details.wk[open]>summary::after{content:"–"}
+details.wk .in{padding:0 14px 12px}
+details.wk .in p{margin:4px 0;font-size:15px}
+.bar{display:flex;gap:2px;margin:16px 0 6px}
+.bar div{flex:1;height:34px;border-radius:3px;background:var(--c);color:#fff;font:600 12px/34px "JetBrains Mono",monospace;text-align:center}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;color:var(--muted)}
+.legend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:2px;background:var(--c);margin-right:6px}
+@media(max-width:600px){.wt thead{display:none}.wt tr{display:grid;padding:8px 0;border-bottom:1px solid var(--line)}.wt td{border:0;padding:2px 0}}
+@media print{details.wk{break-inside:avoid}}
+</style>
+
+</head><body><main>
+<p class="note"><a href="../../../">← CT Tiago Medeiros · início</a></p>
+<h1>Módulo Guarda fechada: fundamento, técnica e conexão</h1>
+<p class="promise">Por que as 60 aulas do módulo de guarda fechada da turma de 10 a 15 anos vão em três pilares, nessa ordem, e o que acontece em cada aula.</p>
+<div class="fig" role="img" aria-label="Mapa: o módulo de guarda fechada tem 12 semanas e 60 aulas, divididas em três pilares em sequência: fundamentos (aulas 1 a 15), técnica (16 a 40) e conexão (41 a 60), e termina na avaliação.">
+<svg viewBox="0 0 720 190" xmlns="http://www.w3.org/2000/svg" font-family="Onest, system-ui, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#677A8E"/></marker></defs>
+<g font-size="13" text-anchor="middle">
+<rect x="4" y="66" width="112" height="56" rx="4" fill="#F5F7F9" stroke="#CBD3DB"/>
+<text x="60" y="90" font-weight="600" fill="#1B2632">Guarda fechada</text><text x="60" y="108" fill="#4A5D72" font-size="12">12 sem. · 60 aulas</text>
+<rect x="140" y="14" width="440" height="162" rx="4" fill="#FCFAF7" stroke="#C9A96E" stroke-width="1.5"/>
+<text x="360" y="38" font-weight="600" fill="#5B4630">Três pilares</text>
+<rect x="156" y="66" width="128" height="56" rx="4" fill="#E9EFF7" stroke="#3767A8"/><text x="220" y="90" font-weight="600" fill="#1B2632">Fundamentos</text><text x="220" y="108" fill="#4A5D72" font-size="12">aulas 1–15</text>
+<rect x="296" y="66" width="128" height="56" rx="4" fill="#EEECFB" stroke="#5A4BD1"/><text x="360" y="90" font-weight="600" fill="#1B2632">Técnica</text><text x="360" y="108" fill="#4A5D72" font-size="12">aulas 16–40</text>
+<rect x="436" y="66" width="128" height="56" rx="4" fill="#E3F3EA" stroke="#2F8A5B"/><text x="500" y="90" font-weight="600" fill="#1B2632">Conexão</text><text x="500" y="108" fill="#4A5D72" font-size="12">aulas 41–60</text>
+<text x="360" y="156" fill="#5B4630" font-size="12">controle → raspagem, reposição, finalização → sequência</text>
+<rect x="604" y="66" width="112" height="56" rx="4" fill="#F5F7F9" stroke="#CBD3DB"/>
+<text x="660" y="90" font-weight="600" fill="#1B2632">Avaliação</text><text x="660" y="108" fill="#4A5D72" font-size="12">aulas 15·40·60</text>
+</g>
+<g stroke="#677A8E" stroke-width="1.5" marker-end="url(#a)"><line x1="118" y1="94" x2="153" y2="94"/><line x1="285" y1="94" x2="293" y2="94"/><line x1="425" y1="94" x2="433" y2="94"/><line x1="566" y1="94" x2="601" y2="94"/></g>
+</svg></div>
+<section><div class="sh" style="--c:var(--blue)"><i><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="3"/><path d="M5 21v-2a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v2"/></svg></i>O cenário</div><h2>A turma de 10 a 15 anos quer chegar ao armlock</h2>
+<p>A turma é uma só, de <span class="num">10</span> a <span class="num">15</span> anos, e o módulo agora é pensado por idade, não por faixa. Hoje estão no tatame, entre outros, o <b>Pedro</b> (11 anos) e a <b>Júlia</b> (14 anos).</p>
+<p>A meta do módulo é que os dois façam, em luta de posição, a sequência <b>raspagem tesoura → montada → armlock</b>. São <span class="num">60</span> aulas, cinco por semana, durante <span class="num">12</span> semanas.</p>
+<p class="note">Pedro e Júlia são alunos de exemplo.</p></section>
+<section><div class="sh" style="--c:var(--bad)"><i><svg viewBox="0 0 24 24"><path d="M12 9v4M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg></i>O que dá errado</div><h2>Começar pela tesoura na aula 1</h2>
+<p>Imagine que o professor quer chegar logo à meta e ensina a tesoura na primeira aula, e o armlock na segunda:</p>
+<ol class="steps">
+<li><b>Aula 1, tesoura.</b> O Pedro tenta a raspagem, mas a Júlia está com a postura alta e o peso para trás. A canela dele não entra na barriga dela, e a raspagem não sai.</li>
+<li><b>Aula 1, de novo.</b> A Júlia raspa o Pedro, mas cai sentada do lado dele em vez de montada. Ele vira de lado e ela perde a posição.</li>
+<li><b>Aula 2, armlock.</b> Nenhum dos dois sabe prender o braço do parceiro. O braço escapa antes de a perna passar pelo rosto.</li>
+<li><b>Aula 3, luta.</b> Cada um tenta uma técnica solta. Ninguém liga a raspagem à montada nem a montada ao armlock, e a luta vira força contra força.</li>
+</ol></section>
+<section><div class="sh" style="--c:var(--amber)"><i><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></i>Por que dá errado</div><h2>Três buracos, cada um com uma causa</h2>
+<table><thead><tr><th>O que aconteceu</th><th>A causa</th></tr></thead><tbody>
+<tr><td>A raspagem não saiu</td><td>A tesoura só funciona depois de quebrar a postura e controlar gola e manga. Esse controle nunca foi ensinado.</td></tr>
+<tr><td>Raspou e perdeu a posição</td><td>A técnica não tinha um ponto final. Estabilizar na montada é um controle à parte, e também ficou de fora.</td></tr>
+<tr><td>Técnicas soltas na luta</td><td>Cada técnica foi treinada sozinha. Ninguém treinou o momento de passar de uma para a outra.</td></tr>
+</tbody></table>
+<p>O ponto comum: a técnica estava no meio de uma corrente, mas o elo de antes (o controle) e o elo de depois (a ligação com a próxima técnica) não foram ensinados.</p></section>
+<section><div class="sh" style="--c:var(--purple)"><i><svg viewBox="0 0 24 24"><path d="M4 7V4h16v3M9 20h6M12 4v16"/></svg></i>O nome</div><h2>Os três pilares do módulo</h2>
+<p>A solução tem nome: <b>os três pilares</b>. O módulo ensina primeiro o <b>fundamento</b> (controle e estabilização da posição), depois a <b>técnica</b> (raspagem, reposição e finalização que saem dela) e por fim a <b>conexão</b> (fundamento + técnica numa sequência só).</p>
+<table><thead><tr><th>Pilar</th><th>O que é</th><th>Exemplo na guarda fechada</th></tr></thead><tbody>
+<tr><td><span class="pill" style="--c:var(--blue)">Fundamentos</span></td><td>Controle e estabilização: a base de uma posição.</td><td>Fechar a guarda + quebrar a postura + abraçar cabeça e braço.</td></tr>
+<tr><td><span class="pill" style="--c:var(--purple)">Técnica</span></td><td>Raspagem, reposição e finalização.</td><td>Raspagem tesoura (tesourinha) de dentro da guarda fechada.</td></tr>
+<tr><td><span class="pill" style="--c:var(--green)">Conexão</span></td><td>Fundamento + técnica em sequência.</td><td>Raspagem tesoura + montada + armlock.</td></tr>
+</tbody></table>
+<div class="key"><b>Ideia-chave.</b> Cada pilar é a base do seguinte. Sem o controle, a técnica não sai; sem a técnica, não há o que conectar. Por isso o módulo anda nessa ordem, e não mistura os três desde a primeira aula.</div></section>
+<section><div class="sh" style="--c:var(--green)"><i><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></i>Como resolve</div><h2>As 60 aulas, pilar por pilar</h2>
+<p>Os pilares viram três blocos de semanas: <span class="num">15</span> aulas de fundamentos, <span class="num">25</span> de técnica e <span class="num">20</span> de conexão. Toda sexta-feira, a 5ª aula da semana, é de revisão e luta de posição.</p>
+<div class="bar" role="img" aria-label="12 semanas: semanas 1 a 3 fundamentos, 4 a 8 técnica, 9 a 12 conexão."><div style="--c:var(--blue)">S1</div><div style="--c:var(--blue)">S2</div><div style="--c:var(--blue)">S3</div><div style="--c:var(--purple)">S4</div><div style="--c:var(--purple)">S5</div><div style="--c:var(--purple)">S6</div><div style="--c:var(--purple)">S7</div><div style="--c:var(--purple)">S8</div><div style="--c:var(--green)">S9</div><div style="--c:var(--green)">S10</div><div style="--c:var(--green)">S11</div><div style="--c:var(--green)">S12</div></div>
+<div class="legend"><span style="--c:var(--blue)">Fundamentos</span><span style="--c:var(--purple)">Técnica</span><span style="--c:var(--green)">Conexão</span></div>
+<p>Com isso, os três buracos fecham: a tesoura chega na aula <span class="num">16</span>, quando o Pedro já quebra a postura e controla gola e manga (aulas 2 a 4). A Júlia já sabe estabilizar na montada (aula 13). E a sequência tesoura → montada → armlock é treinada como uma coisa só na aula <span class="num">42</span>.</p>
+<p>Toda aula mantém a estrutura de <span class="num">60</span> minutos: preparação (10), técnica em pé (10), técnica no chão (20), específico (15) e fechamento (5). Abra cada semana para ver as aulas.</p>
+<details class="wk" open><summary><span class="pill" style="--c:var(--blue)">Fundamentos</span>Semana 1 · Fechar a guarda e quebrar a postura <span class="note num">aulas 1–5</span></summary><div class="in">
+<p><b>Preparação:</b> Rolamento para frente e para trás, fuga de quadril, ponte (upa). Jogo motor: pega-pega de quatro apoios.</p><p><b>Técnica em pé:</b> Postura e base em pé: pés afastados, joelhos dobrados, deslocar sem cruzar os pés.</p>
+<table class="wt"><thead><tr><th>Aula</th><th>Técnica no chão</th><th>Objetivo</th><th>Específico</th></tr></thead><tbody>
+<tr><td><span class="num">1</span> · O que é a guarda fechada</td><td>Fechar a guarda: pernas cruzadas nas costas do parceiro, joelhos apertando, sem espremer as costelas.</td><td>Fechar e manter a guarda enquanto o parceiro se mexe de leve.</td><td>Fecha a porta (leve)</td></tr>
+<tr><td><span class="num">2</span> · Quebrar a postura</td><td>Puxar com os joelhos e com as duas mãos na gola, trazendo o peito do parceiro para baixo.</td><td>Quebrar a postura do parceiro em até 5 s, 10 vezes de cada lado.</td><td>Quebra a postura</td></tr>
+<tr><td><span class="num">3</span> · Manter a postura quebrada</td><td>Depois de quebrar: abraçar a cabeça e um braço, peito com peito, guarda fechada alta.</td><td>Segurar o parceiro colado por 10 s sem soltar a guarda.</td><td>Cola no peito</td></tr>
+<tr><td><span class="num">4</span> · Pegadas da guarda</td><td>Pegada de manga e gola cruzada; soltar a pegada que o parceiro fez na sua gola.</td><td>Conseguir duas pegadas e mantê-las por 5 s.</td><td>Guerra de pegadas</td></tr>
+<tr><td><span class="num">5</span> · Revisão da semana 1</td><td>Fechar, quebrar, colar e pegar, em sequência, em drill de 1 min por dupla.</td><td>Fazer a sequência inteira sem parar, dos dois lados.</td><td>Rei da guarda: Quebra a postura</td></tr>
+</tbody></table></div></details>
+<details class="wk"><summary><span class="pill" style="--c:var(--blue)">Fundamentos</span>Semana 2 · Ângulo, postura por cima e controle de braço <span class="note num">aulas 6–10</span></summary><div class="in">
+<p><b>Preparação:</b> Rolamento lateral, queda para trás, fuga de quadril para os dois lados. Jogo motor: &quot;pega o rabo&quot; (faixa presa na calça).</p><p><b>Técnica em pé:</b> Pegada de gola e manga em pé, com deslocamento.</p>
+<table class="wt"><thead><tr><th>Aula</th><th>Técnica no chão</th><th>Objetivo</th><th>Específico</th></tr></thead><tbody>
+<tr><td><span class="num">6</span> · Criar ângulo</td><td>Abrir a guarda, pé no quadril, fugir o quadril para o lado e fechar de novo, agora em ângulo.</td><td>Sair do centro e fechar a guarda de lado em menos de 3 s.</td><td>Caça ao ângulo</td></tr>
+<tr><td><span class="num">7</span> · Postura por cima</td><td>Joelhos afastados, quadril baixo, costas retas, cabeça para cima, mãos no quadril ou no peito do parceiro.</td><td>Manter a postura 30 s contra puxões leves.</td><td>Quebra a postura (foco em quem está por cima)</td></tr>
+<tr><td><span class="num">8</span> · Recuperar a postura</td><td>Por cima, depois de ser quebrado: soltar a pegada da gola, mãos no quadril, cabeça para trás, endireitar as costas.</td><td>Voltar à postura em até 10 s partindo da postura quebrada.</td><td>Levanta a cabeça</td></tr>
+<tr><td><span class="num">9</span> · Prender o braço</td><td>Por baixo: manga + braço por cima (overhook), prender o braço do parceiro no peito.</td><td>Isolar um braço e mantê-lo preso 5 s; base para armlock e kimura.</td><td>Prende o braço</td></tr>
+<tr><td><span class="num">10</span> · Revisão da semana 2</td><td>Circuito: ângulo, postura por cima, recuperar postura, prender o braço.</td><td>Fazer cada estação dos dois lados, por cima e por baixo.</td><td>Quebra a postura com placar</td></tr>
+</tbody></table></div></details>
+<details class="wk"><summary><span class="pill" style="--c:var(--blue)">Fundamentos</span>Semana 3 · Sentar, abrir e estabilizar <span class="note num">aulas 11–15</span></summary><div class="in">
+<p><b>Preparação:</b> Rolamentos, ponte, levantada técnica. Jogo motor: &quot;cavalinho&quot; (montar e manter).</p><p><b>Técnica em pé:</b> Quebra de pegada em pé: soltar gola e manga.</p>
+<table class="wt"><thead><tr><th>Aula</th><th>Técnica no chão</th><th>Objetivo</th><th>Específico</th></tr></thead><tbody>
+<tr><td><span class="num">11</span> · Sentar na guarda</td><td>Por baixo: sentar com apoio da mão no chão (base para a raspagem de quadril) e voltar a deitar.</td><td>Sentar e voltar 10 vezes sem abrir a guarda.</td><td>Senta e encosta</td></tr>
+<tr><td><span class="num">12</span> · Abrir a guarda de joelhos</td><td>Por cima: postura, mãos no quadril, um joelho para trás, abrir a guarda com o cotovelo e o joelho.</td><td>Abrir a guarda com segurança, sem enfiar a mão no chão entre as pernas.</td><td>Abre a porta</td></tr>
+<tr><td><span class="num">13</span> · Estabilizar na montada</td><td>Montada baixa: joelhos colados, pés por baixo das pernas do parceiro, quadril baixo, mãos de base. É onde a raspagem termina.</td><td>Ficar 10 s montado com o parceiro tentando sair com upa.</td><td>Rei da montada (20 s)</td></tr>
+<tr><td><span class="num">14</span> · Fundamentos em cadeia</td><td>Quebrar a postura, colar, criar ângulo, prender o braço, em sequência.</td><td>Encadear os quatro controles sem perder a guarda.</td><td>Escada da guarda</td></tr>
+<tr><td><span class="num">15</span> · Fechamento do pilar Fundamentos</td><td>Revisão e checklist de fundamentos (ver Avaliação). Luta de posição.</td><td>Cada aluno mostra os controles por baixo e por cima.</td><td>Rei da guarda: Quebra a postura</td></tr>
+</tbody></table></div></details>
+<details class="wk"><summary><span class="pill" style="--c:var(--purple)">Técnica</span>Semana 4 · Raspagens I: tesoura e quadril <span class="note num">aulas 16–20</span></summary><div class="in">
+<p><b>Preparação:</b> Fuga de quadril, ponte, rolamentos. Jogo motor: &quot;vira a tartaruga&quot; (virar o parceiro de 4 apoios).</p><p><b>Técnica em pé:</b> Puxar para a guarda com segurança: pegada, sentar e fechar. Nunca pular.</p>
+<table class="wt"><thead><tr><th>Aula</th><th>Técnica no chão</th><th>Objetivo</th><th>Específico</th></tr></thead><tbody>
+<tr><td><span class="num">16</span> · Raspagem tesoura (tesourinha)</td><td>Pegada de gola e manga, fuga de quadril, canela na barriga do parceiro, perna de baixo varre o joelho.</td><td>Fazer a tesoura com parceiro sem resistência, 10 vezes de cada lado.</td><td>Vira-vira (só tesoura)</td></tr>
+<tr><td><span class="num">17</span> · Tesoura: desequilibrar e cair montado</td><td>Puxar o parceiro para frente antes de varrer e terminar montado, de joelhos colados.</td><td>Raspar e chegar à montada em um movimento.</td><td>Vira-vira (só tesoura)</td></tr>
+<tr><td><span class="num">18</span> · Raspagem de quadril</td><td>Sentar, mão no chão, braço por cima do ombro do parceiro, quadril sobe e empurra para o lado.</td><td>Fazer a raspagem de quadril 10 vezes de cada lado.</td><td>Vira-vira (só quadril)</td></tr>
+<tr><td><span class="num">19</span> · Quadril contra postura alta</td><td>Usar a raspagem de quadril no momento em que o parceiro levanta a postura.</td><td>Reconhecer a hora certa: parceiro com as costas retas.</td><td>Senta e vira</td></tr>
+<tr><td><span class="num">20</span> · Revisão das raspagens I</td><td>Drill de tesoura e quadril alternados.</td><td>Escolher a raspagem certa para a reação do parceiro.</td><td>Vira-vira (tesoura ou quadril)</td></tr>
+</tbody></table></div></details>
+<details class="wk"><summary><span class="pill" style="--c:var(--purple)">Técnica</span>Semana 5 · Raspagem II e reposição de guarda <span class="note num">aulas 21–25</span></summary><div class="in">
+<p><b>Preparação:</b> Fuga de quadril para trás e para o lado, rolamento para trás. Jogo motor: &quot;pés no escudo&quot; (manter o parceiro longe só com os pés).</p><p><b>Técnica em pé:</b> Queda para trás com segurança, com pegada, terminando de guarda.</p>
+<table class="wt"><thead><tr><th>Aula</th><th>Técnica no chão</th><th>Objetivo</th><th>Específico</th></tr></thead><tbody>
+<tr><td><span class="num">21</span> · Raspagem de pêndulo (balança)</td><td>Manga e perna do parceiro presas, uma perna balança por cima, a outra varre.</td><td>Fazer o pêndulo 10 vezes de cada lado.</td><td>Vira-vira (só pêndulo)</td></tr>
+<tr><td><span class="num">22</span> · Reposição: guarda aberta de joelhos</td><td>Quando o parceiro abre a guarda: joelhos por dentro, pés no quadril, fechar a guarda de novo.</td><td>Voltar para a guarda fechada em até 5 s.</td><td>Volta pra casa</td></tr>
+<tr><td><span class="num">23</span> · Reposição: parceiro em pé</td><td>Parceiro levanta: pés no quadril, fugir o quadril, puxar pela manga e fechar de novo.</td><td>Fechar a guarda com o parceiro em pé, sem levar pisão.</td><td>Volta pra casa (em pé)</td></tr>
+<tr><td><span class="num">24</span> · Reposição contra a passagem</td><td>Parceiro tenta ir para o lado: enquadrar, fugir o quadril, joelho por dentro, fechar.</td><td>Impedir a passagem e voltar a fechar a guarda.</td><td>Não deixa passar</td></tr>
+<tr><td><span class="num">25</span> · Revisão de raspagens e reposições</td><td>Drill de três raspagens + duas reposições.</td><td>Fazer cada técnica com resistência leve.</td><td>Volta pra casa + Vira-vira</td></tr>
+</tbody></table></div></details>
+<details class="wk"><summary><span class="pill" style="--c:var(--purple)">Técnica</span>Semana 6 · Finalizações I: armlock, estrangulamento cruzado e kimura <span class="note num">aulas 26–30</span></summary><div class="in">
+<p><b>Preparação:</b> Ponte, fuga de quadril, rolamentos. Jogo motor: &quot;bater e soltar&quot; (exercício de reação ao tapinha).</p><p><b>Técnica em pé:</b> Pegada, puxar para a guarda, fechar e quebrar a postura.</p>
+<table class="wt"><thead><tr><th>Aula</th><th>Técnica no chão</th><th>Objetivo</th><th>Específico</th></tr></thead><tbody>
+<tr><td><span class="num">26</span> · Armlock da guarda</td><td>Prender o braço, pé no quadril, girar, perna sobre o rosto, joelhos apertados, quadril sobe devagar.</td><td>Encaixar o armlock com segurança; bater e soltar.</td><td>Caça ao braço</td></tr>
+<tr><td><span class="num">27</span> · Armlock: detalhes e segurança</td><td>Polegar do parceiro para cima, cotovelo acima do quadril, pressão lenta. Quem está embaixo solta no primeiro tapinha.</td><td>Finalizar devagar e soltar na hora do tapinha.</td><td>Caça ao braço</td></tr>
+<tr><td><span class="num">28</span> · Estrangulamento cruzado</td><td>Primeira mão funda na gola, segunda mão cruzada, puxar os cotovelos para fora e para baixo.</td><td>Montar as duas pegadas com a postura quebrada.</td><td>Caça à gola</td></tr>
+<tr><td><span class="num">29</span> · Kimura da guarda</td><td>Parceiro apoia a mão no chão: sentar, pegada no punho, passar o braço por cima, voltar e girar.</td><td>Encaixar a kimura quando o parceiro posta a mão.</td><td>Caça ao braço (armlock ou kimura)</td></tr>
+<tr><td><span class="num">30</span> · Revisão das finalizações I</td><td>Drill das três finalizações dos dois lados.</td><td>Escolher a finalização certa para o braço que o parceiro oferece.</td><td>Escolha o caminho (só finalizações)</td></tr>
+</tbody></table></div></details>
+<details class="wk"><summary><span class="pill" style="--c:var(--purple)">Técnica</span>Semana 7 · Finalização II (triângulo) e defesas por cima <span class="note num">aulas 31–35</span></summary><div class="in">
+<p><b>Preparação:</b> Ponte, rolamento para trás com as pernas abertas, fuga de quadril. Jogo motor: &quot;pernas de tesoura&quot; (prender a cintura do parceiro com as pernas).</p><p><b>Técnica em pé:</b> Sprawl básico contra a entrada nas pernas.</p>
+<table class="wt"><thead><tr><th>Aula</th><th>Técnica no chão</th><th>Objetivo</th><th>Específico</th></tr></thead><tbody>
+<tr><td><span class="num">31</span> · Triângulo da guarda</td><td>Um braço dentro, um fora, perna por cima do ombro, fechar o triângulo, criar ângulo. Nunca puxar a cabeça.</td><td>Fechar o triângulo com ângulo, sem puxar a cabeça.</td><td>Caça ao triângulo</td></tr>
+<tr><td><span class="num">32</span> · Triângulo: ajuste e segurança</td><td>Apertar com os joelhos e o quadril, controlar o braço. Puxar a cabeça é proibido para menores de 16 anos.</td><td>Finalizar só com pernas e quadril.</td><td>Caça ao triângulo</td></tr>
+<tr><td><span class="num">33</span> · Defesas de finalização por cima</td><td>Armlock: cotovelo para dentro, empilhar o parceiro. Cruzado: postura e mão protegendo a gola.</td><td>Sobreviver 30 s sem ser finalizado.</td><td>Sobrevive</td></tr>
+<tr><td><span class="num">34</span> · Defesa de raspagem por cima</td><td>Base larga, mão no quadril, postar a mão do lado que a raspagem vai, joelho aberto.</td><td>Não ser raspado em 30 s.</td><td>Vira-vira (foco em quem está por cima)</td></tr>
+<tr><td><span class="num">35</span> · Revisão das técnicas por baixo e por cima</td><td>Rodada completa: cada aluno ataca e defende.</td><td>Usar raspagem ou finalização quando a defesa abre.</td><td>Escolha o caminho</td></tr>
+</tbody></table></div></details>
+<details class="wk"><summary><span class="pill" style="--c:var(--purple)">Técnica</span>Semana 8 · Técnicas sob resistência e avaliação do pilar <span class="note num">aulas 36–40</span></summary><div class="in">
+<p><b>Preparação:</b> Movimentos-base em circuito (1 min cada). Jogo motor: &quot;rei do tatame&quot; (empurrar para fora da área, de joelhos).</p><p><b>Técnica em pé:</b> Jogo de pegadas em pé: quem fizer duas pegadas primeiro ganha a rodada.</p>
+<table class="wt"><thead><tr><th>Aula</th><th>Técnica no chão</th><th>Objetivo</th><th>Específico</th></tr></thead><tbody>
+<tr><td><span class="num">36</span> · Tesoura e quadril com resistência</td><td>Resistência progressiva: 30% na primeira rodada, 50% na segunda, 70% na terceira.</td><td>Raspar com o parceiro reagindo.</td><td>Vira-vira</td></tr>
+<tr><td><span class="num">37</span> · Pêndulo e reposições com resistência</td><td>Mesma progressão de resistência.</td><td>Repor a guarda e raspar na sequência.</td><td>Volta pra casa + Vira-vira</td></tr>
+<tr><td><span class="num">38</span> · Armlock e cruzado com resistência</td><td>Mesma progressão; finalização sempre lenta.</td><td>Encaixar a finalização com o parceiro defendendo.</td><td>Caça ao braço / Caça à gola</td></tr>
+<tr><td><span class="num">39</span> · Kimura e triângulo com resistência</td><td>Mesma progressão; triângulo sem puxar a cabeça.</td><td>Encaixar com o parceiro defendendo.</td><td>Caça ao braço / Caça ao triângulo</td></tr>
+<tr><td><span class="num">40</span> · Fechamento do pilar Técnica</td><td>Checklist de técnica (ver Avaliação): uma raspagem, uma reposição e uma finalização por aluno.</td><td>Mostrar as três em drill e tentar em luta de posição.</td><td>Rei da guarda: Escolha o caminho</td></tr>
+</tbody></table></div></details>
+<details class="wk"><summary><span class="pill" style="--c:var(--green)">Conexão</span>Semana 9 · Raspagem + montada + finalização <span class="note num">aulas 41–45</span></summary><div class="in">
+<p><b>Preparação:</b> Rolamentos, ponte, levantada técnica. Jogo motor: &quot;cavalinho&quot; com troca de cavaleiro.</p><p><b>Técnica em pé:</b> Pegada, puxar para a guarda e já armar a tesoura.</p>
+<table class="wt"><thead><tr><th>Aula</th><th>Técnica no chão</th><th>Objetivo</th><th>Específico</th></tr></thead><tbody>
+<tr><td><span class="num">41</span> · Tesoura + montada</td><td>Raspar com a tesoura e estabilizar a montada 3 s (fundamento da semana 3).</td><td>Raspar e estabilizar sem perder a montada.</td><td>Missão em cadeia (raspagem e montada)</td></tr>
+<tr><td><span class="num">42</span> · Tesoura + montada + armlock</td><td>A sequência do exemplo do pilar: tesoura, estabilizar, armlock da montada.</td><td>Fazer a sequência inteira, dos dois lados.</td><td>Missão em cadeia</td></tr>
+<tr><td><span class="num">43</span> · Quadril + montada + estrangulamento de gola</td><td>Raspagem de quadril, estabilizar, estrangulamento de gola na montada.</td><td>Fazer a sequência inteira, dos dois lados.</td><td>Missão em cadeia</td></tr>
+<tr><td><span class="num">44</span> · Pêndulo + montada + armlock</td><td>Pêndulo, cair montado, estabilizar, armlock.</td><td>Fazer a sequência inteira, dos dois lados.</td><td>Missão em cadeia</td></tr>
+<tr><td><span class="num">45</span> · Revisão das conexões de raspagem</td><td>Cada dupla escolhe duas sequências e faz com resistência leve.</td><td>Completar ao menos uma sequência na luta de posição.</td><td>Missão em cadeia com placar</td></tr>
+</tbody></table></div></details>
+<details class="wk"><summary><span class="pill" style="--c:var(--green)">Conexão</span>Semana 10 · Ataques encadeados de dentro da guarda <span class="note num">aulas 46–50</span></summary><div class="in">
+<p><b>Preparação:</b> Ponte, fuga de quadril, rolamento para trás. Jogo motor: &quot;bater e soltar&quot; em duplas.</p><p><b>Técnica em pé:</b> Quebra de pegada e postura em pé contra puxões.</p>
+<table class="wt"><thead><tr><th>Aula</th><th>Técnica no chão</th><th>Objetivo</th><th>Específico</th></tr></thead><tbody>
+<tr><td><span class="num">46</span> · Quebrar a postura + armlock</td><td>Fundamento (quebrar e prender o braço) seguido do armlock.</td><td>Chegar ao armlock partindo da postura alta do parceiro.</td><td>Missão em cadeia (quebra e finaliza)</td></tr>
+<tr><td><span class="num">47</span> · Kimura defendida + raspagem de quadril</td><td>Parceiro defende a kimura puxando o braço: sentar e raspar de quadril.</td><td>Trocar de técnica quando o parceiro defende.</td><td>Escolha o caminho</td></tr>
+<tr><td><span class="num">48</span> · Armlock defendido + triângulo</td><td>Parceiro tira o braço do armlock: fechar o triângulo pelo braço que ficou dentro.</td><td>Trocar do armlock para o triângulo sem soltar a guarda.</td><td>Escolha o caminho</td></tr>
+<tr><td><span class="num">49</span> · Estrangulamento cruzado + armlock</td><td>Parceiro empurra para defender o cruzado e estica o braço: armlock.</td><td>Ler a defesa e trocar de ataque.</td><td>Escolha o caminho</td></tr>
+<tr><td><span class="num">50</span> · Revisão dos ataques encadeados</td><td>Cada aluno mostra duas cadeias de ataque.</td><td>Encadear dois ataques com resistência leve.</td><td>Rei da guarda: Escolha o caminho</td></tr>
+</tbody></table></div></details>
+<details class="wk"><summary><span class="pill" style="--c:var(--green)">Conexão</span>Semana 11 · Reposição na cadeia e o lado de cima <span class="note num">aulas 51–55</span></summary><div class="in">
+<p><b>Preparação:</b> Movimentos-base em circuito. Jogo motor: &quot;pés no escudo&quot;.</p><p><b>Técnica em pé:</b> Puxar para a guarda e repor quando o parceiro tenta passar.</p>
+<table class="wt"><thead><tr><th>Aula</th><th>Técnica no chão</th><th>Objetivo</th><th>Específico</th></tr></thead><tbody>
+<tr><td><span class="num">51</span> · Reposição + fechar + tesoura</td><td>Repor a guarda, fechar, quebrar a postura e raspar de tesoura.</td><td>Sair da defesa e chegar à raspagem.</td><td>Volta pra casa e vira</td></tr>
+<tr><td><span class="num">52</span> · Tesoura defendida + pêndulo</td><td>Parceiro tira o peso para trás contra a tesoura: trocar para o pêndulo e cair montado.</td><td>Trocar de raspagem conforme a reação.</td><td>Vira-vira</td></tr>
+<tr><td><span class="num">53</span> · Por cima: postura + quebra de pegada + abrir a guarda</td><td>Cadeia de quem está por cima: manter a postura, soltar as pegadas, abrir a guarda de joelhos. A passagem em si fica para o módulo de passagem.</td><td>Abrir a guarda sem ser raspado nem finalizado.</td><td>Abre a porta</td></tr>
+<tr><td><span class="num">54</span> · Minha cadeia</td><td>Cada aluno monta a própria sequência: um fundamento + duas técnicas.</td><td>Fazer a própria cadeia 5 vezes com resistência leve.</td><td>Missão em cadeia (livre)</td></tr>
+<tr><td><span class="num">55</span> · Revisão da semana 11</td><td>Luta de posição começando na guarda fechada, com placar.</td><td>Usar a própria cadeia na luta.</td><td>Missão em cadeia com placar</td></tr>
+</tbody></table></div></details>
+<details class="wk"><summary><span class="pill" style="--c:var(--green)">Conexão</span>Semana 12 · Revisão e avaliação do módulo <span class="note num">aulas 56–60</span></summary><div class="in">
+<p><b>Preparação:</b> Movimentos-base completos. Jogo motor à escolha da turma.</p><p><b>Técnica em pé:</b> Revisão: postura, pegadas, quebra de pegada, puxar para a guarda, queda para trás.</p>
+<table class="wt"><thead><tr><th>Aula</th><th>Técnica no chão</th><th>Objetivo</th><th>Específico</th></tr></thead><tbody>
+<tr><td><span class="num">56</span> · Revisão: fundamentos</td><td>Circuito de estações com todos os controles das semanas 1 a 3.</td><td>Fazer cada controle por baixo e por cima.</td><td>Quebra a postura</td></tr>
+<tr><td><span class="num">57</span> · Revisão: técnicas</td><td>Circuito de estações: três raspagens, três reposições, quatro finalizações.</td><td>Fazer cada técnica com resistência leve.</td><td>Escolha o caminho</td></tr>
+<tr><td><span class="num">58</span> · Revisão: conexões</td><td>Cada aluno escolhe duas conexões e treina com resistência.</td><td>Completar as duas conexões com resistência.</td><td>Missão em cadeia</td></tr>
+<tr><td><span class="num">59</span> · Torneio interno da guarda</td><td>Rodadas de luta de posição na guarda fechada, com placar e troca de parceiros.</td><td>Aplicar o módulo em luta.</td><td>Rei da guarda com placar</td></tr>
+<tr><td><span class="num">60</span> · Avaliação do módulo</td><td>Checklist final (ver Avaliação), conversa com a turma e apresentação do próximo módulo (100 quilos).</td><td>Cada aluno é avaliado nos três pilares.</td><td>Missão em cadeia (avaliação)</td></tr>
+</tbody></table></div></details>
+<h2>Os jogos do específico</h2><p>Todos começam na guarda fechada, salvo quando a regra diz outra coisa. Rodadas de <span class="num">30</span> s a <span class="num">1</span> min; quem perde troca de lugar com o próximo da fila.</p>
+<details class="wk"><summary>Regras dos 22 jogos</summary><div class="in"><table><thead><tr><th>Jogo</th><th>Como começa</th><th>Quem ganha</th></tr></thead><tbody>
+<tr><td>Fecha a porta</td><td>Um começa com a guarda fechada; o de cima tenta abrir de joelhos.</td><td>Quem está por baixo ganha se mantiver a guarda fechada 30 s, sem espremer as costelas. Quem está por cima ganha se abrir.</td></tr>
+<tr><td>Quebra a postura</td><td>Igual à Metodologia Kids 2027: um na guarda fechada, o outro com postura.</td><td>Por baixo ganha ao quebrar a postura e segurar 3 s. Por cima ganha ao manter a postura 30 s.</td></tr>
+<tr><td>Cola no peito</td><td>Começa com a postura já quebrada e o abraço na cabeça e no braço.</td><td>Por baixo ganha se segurar 20 s. Por cima ganha se recuperar a postura.</td></tr>
+<tr><td>Guerra de pegadas</td><td>Começa na guarda fechada, sem pegadas.</td><td>Ganha quem fizer duas pegadas e segurar 5 s primeiro.</td></tr>
+<tr><td>Caça ao ângulo</td><td>Começa na guarda fechada, de frente.</td><td>Por baixo ganha ao fugir o quadril e fechar a guarda de lado (ângulo) por 3 s. Por cima ganha ao manter o parceiro de frente 30 s.</td></tr>
+<tr><td>Levanta a cabeça</td><td>Começa com a postura quebrada.</td><td>Por cima ganha ao recuperar a postura em até 20 s; por baixo ganha se segurar.</td></tr>
+<tr><td>Prende o braço</td><td>Começa na guarda fechada.</td><td>Por baixo ganha ao prender um braço no peito por 5 s; por cima ganha ao manter os dois braços livres por 30 s.</td></tr>
+<tr><td>Senta e encosta</td><td>Começa na guarda fechada.</td><td>Por baixo ganha ao sentar com apoio da mão e tocar o ombro do parceiro; por cima ganha ao manter o parceiro deitado 30 s.</td></tr>
+<tr><td>Abre a porta</td><td>Igual ao Fecha a porta, com foco em quem está por cima.</td><td>Por cima ganha ao abrir a guarda com segurança; por baixo ganha se fechar de novo ou mantiver 30 s.</td></tr>
+<tr><td>Rei da montada</td><td>Igual à Metodologia Kids 2027, com 20 s.</td><td>Montado ganha ao ficar 20 s; quem está embaixo ganha ao sair e vira o novo rei.</td></tr>
+<tr><td>Escada da guarda</td><td>Começa na guarda fechada.</td><td>Cada controle vale um degrau: quebrar a postura, colar, ângulo, prender o braço. Ganha quem subir mais degraus em 1 min.</td></tr>
+<tr><td>Vira-vira</td><td>Começa na guarda fechada. A raspagem permitida muda conforme a aula.</td><td>Por baixo ganha ao raspar e estabilizar 3 s por cima. Por cima ganha ao manter a postura 30 s ou ficar em pé.</td></tr>
+<tr><td>Senta e vira</td><td>Começa com o de cima de postura alta.</td><td>Por baixo ganha com a raspagem de quadril; por cima ganha ao manter a posição 30 s.</td></tr>
+<tr><td>Volta pra casa</td><td>Começa com a guarda aberta (de cima de joelhos ou em pé, conforme a aula).</td><td>Por baixo ganha ao fechar a guarda de novo; por cima ganha ao passar para o lado e segurar 3 s.</td></tr>
+<tr><td>Não deixa passar</td><td>Igual à Metodologia Kids 2027 (módulo de guarda aberta), começando com a guarda recém-aberta.</td><td>Quem passa e segura 3 s ganha; quem repõe a guarda ou raspa também ganha.</td></tr>
+<tr><td>Caça ao braço</td><td>Começa na guarda fechada.</td><td>Por baixo ganha ao encaixar a finalização da aula; finaliza devagar e o parceiro bate. Por cima ganha ao sobreviver 30 s ou ficar em pé.</td></tr>
+<tr><td>Caça à gola</td><td>Igual ao Caça ao braço, com o estrangulamento cruzado.</td><td>Por baixo ganha ao montar as duas pegadas e o parceiro bater. Por cima ganha ao manter a postura 30 s.</td></tr>
+<tr><td>Caça ao triângulo</td><td>Igual ao Caça ao braço, com o triângulo.</td><td>Por baixo ganha ao fechar o triângulo com ângulo, sem puxar a cabeça. Por cima ganha ao tirar o braço ou ficar em pé.</td></tr>
+<tr><td>Sobrevive</td><td>Por baixo ataca com qualquer finalização da guarda que a turma já aprendeu.</td><td>Por cima ganha se sobreviver 30 s; por baixo ganha se finalizar.</td></tr>
+<tr><td>Escolha o caminho</td><td>Começa na guarda fechada, valendo tudo que a turma já aprendeu.</td><td>Por baixo ganha ao raspar e estabilizar 3 s ou ao finalizar. Por cima ganha ao manter a postura 30 s ou abrir a guarda.</td></tr>
+<tr><td>Missão em cadeia</td><td>Começa na guarda fechada; cada dupla recebe a sequência da aula.</td><td>Placar: raspagem vale 1, estabilizar a montada 3 s vale 2, finalização vale 3. Ganha quem fizer mais pontos em 1 min.</td></tr>
+<tr><td>Rei da guarda</td><td>Formato de rodízio, para qualquer jogo acima.</td><td>Quem ganha fica no tatame e enfrenta o próximo da fila; quem perde vai para o fim da fila.</td></tr>
+</tbody></table></div></details>
+<h2>Ajuste por idade e segurança</h2>
+<table><thead><tr><th>Idade</th><th>Como treina</th></tr></thead><tbody>
+<tr><td>10 a 12 anos</td><td>Resistência leve (até 50%). Nos jogos de finalização, chega à posição e o parceiro bate antes de qualquer pressão. Rodadas de 30 s.</td></tr>
+<tr><td>13 a 15 anos</td><td>Resistência progressiva até 70% na semana 8 e nas conexões. Finalização lenta com tapinha. Rodadas de até 1 min.</td></tr>
+</tbody></table>
+<div class="key"><b>Proibido para menores de 16 anos (IBJJF):</b> espremer as costelas ou os rins com a guarda fechada, puxar a cabeça no triângulo, guilhotina frontal, chave de pulso e estrangulamento com as mangas (ezequiel).</div>
+<h2>Avaliação</h2>
+<p>Um checklist ao fim de cada pilar, com três marcas: faz sozinho, faz com ajuda, ainda não faz.</p>
+<ul class="steps">
+<li><b>Aula 15, fundamentos:</b> fecha a guarda sem espremer, quebra a postura, segura colado 10 s, cria ângulo, prende o braço; por cima, mantém e recupera a postura e abre a guarda de joelhos.</li>
+<li><b>Aula 40, técnica:</b> uma raspagem, uma reposição e uma finalização, em drill e em luta de posição.</li>
+<li><b>Aula 60, conexão:</b> duas sequências completas, sendo uma delas tesoura + montada + armlock.</li>
+</ul></section>
+<section><div class="sh" style="--c:var(--purple)"><i><svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/></svg></i>Termos</div><dl>
+<dt>Pilar</dt><dd>Cada uma das três etapas do módulo: fundamentos, técnica e conexão. <span class="avoid">Evite: “fase”, “nível”.</span></dd>
+<dt>Fundamento</dt><dd>Controle e estabilização de uma posição, antes de qualquer técnica. <span class="avoid">Evite: “básico” (na Metodologia, básico é a técnica da semana 2).</span></dd>
+<dt>Estabilizar</dt><dd>Ficar na posição com controle por um tempo combinado, em geral 3 s.</dd>
+<dt>Raspagem</dt><dd>Técnica de quem está por baixo na guarda para inverter e ficar por cima.</dd>
+<dt>Reposição de guarda</dt><dd>Voltar para a guarda quando o parceiro abre ou tenta passar. <span class="avoid">Evite: “defesa de passagem”.</span></dd>
+<dt>Finalização</dt><dd>Chave ou estrangulamento que faz o parceiro bater.</dd>
+<dt>Conexão</dt><dd>Sequência que junta um fundamento e uma ou mais técnicas sem parar. <span class="avoid">Evite: “combinação”, “avançado”.</span></dd>
+<dt>Quebrar a postura</dt><dd>Trazer o tronco do parceiro para baixo, com as pernas e a pegada na gola.</dd>
+<dt>Específico</dt><dd>Luta de posição em forma de jogo, começando na guarda fechada, com regra de vitória.</dd>
+</dl></section>
+<section><div class="sh" style="--c:var(--teal)"><i><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3M12 17h.01"/></svg></i>Confira</div>
+<div class="q"><p>Aula 18, raspagem de quadril. O Pedro não consegue sentar na guarda: a Júlia o empurra de volta toda vez. Qual aula ele precisa revisar?</p><button data-r="0">A aula 26, armlock da guarda.</button><button data-r="1">A aula 11, sentar na guarda: é o fundamento da raspagem de quadril.</button><button data-r="0">Nenhuma: é só fazer mais força.</button><div class="why">Sentar com apoio da mão é o controle que a raspagem de quadril precisa. É o mesmo buraco do cenário: técnica sem o fundamento de antes.</div></div>
+<div class="q"><p>A Júlia faz a tesoura bem em drill, mas na luta cai do lado do Pedro e perde a posição. O que falta?</p><button data-r="1">Estabilizar na montada (aula 13), o ponto final da raspagem.</button><button data-r="0">Aprender outra raspagem.</button><button data-r="0">Mais força nas pernas.</button><div class="why">Raspar e estabilizar são coisas diferentes. A aula 13 treina a montada baixa justamente porque é onde as raspagens terminam.</div></div>
+<div class="q"><p>Em que pilar entra a sequência “armlock defendido → triângulo”?</p><button data-r="0">Técnica, porque tem duas finalizações.</button><button data-r="1">Conexão: junta técnicas em sequência, lendo a reação do parceiro.</button><button data-r="0">Fundamentos, porque começa na guarda.</button><div class="why">Quando uma técnica leva à outra sem parar, é conexão. Está na aula 48.</div></div>
+<div class="q"><p>No jogo Caça ao triângulo, um aluno de 13 anos fecha o triângulo e puxa a cabeça do parceiro. O que o professor faz?</p><button data-r="0">Deixa, porque 13 a 15 anos pode mais.</button><button data-r="1">Para a rodada: puxar a cabeça no triângulo é proibido para menores de 16 anos.</button><button data-r="0">Conta ponto em dobro.</button><div class="why">A tabela IBJJF proíbe o triângulo puxando a cabeça para 4 a 15 anos. A finalização é só com pernas e quadril.</div></div>
+</section>
+<section><div class="sh" style="--c:var(--sand)"><i><svg viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg></i>Fontes</div><ul class="src">
+<li><a href="https://docs.google.com/document/d/14hDQUhl6LTqN9rJzYMiat3vXqjNkY4IPd8kagLJumRM/edit">Módulo 1 · Guarda fechada (10 a 15 anos) · 60 aulas</a>, CT Tiago Medeiros (Google Drive). O plano completo, com as suposições. <span class="next">Próxima leitura</span></li>
+<li><a href="https://docs.google.com/document/d/18yrCNaNTNijR6qF8z6s6-0Tx8x44LKvvnSqnLzchXhw/edit">Metodologia Kids 2027</a>, CT Tiago Medeiros (Google Drive). Estrutura da aula, ciclo do módulo e jogos.</li>
+<li><a href="https://Www.Ibjjf.com/rails/active_storage/blobs/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBcE1WIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--e13c15f6e568323ecea8ef21a102b726067a4540/20240101_GolpesProibidos_EN.pdf">IBJJF: golpes proibidos por idade (2024)</a>.</li>
+<li><a href="https://pbjjf.smoothcomp.com/en/event/13892/page/33277/technical-fouls-illegal-moves">PBJJF: lista de golpes proibidos por faixa etária</a>.</li>
+</ul></section>
+</main><script>
+{
+  for (const q of document.querySelectorAll('.q')) {
+    q.addEventListener('click', e => {
+      const b = e.target.closest('button'); if (!b) return;
+      for (const x of q.querySelectorAll('button')) x.classList.remove('ok','bad');
+      b.classList.add(b.dataset.r === '1' ? 'ok' : 'bad');
+      q.classList.add('done');
+    });
+  }
+}
+</script>
+</body>
+</html>
