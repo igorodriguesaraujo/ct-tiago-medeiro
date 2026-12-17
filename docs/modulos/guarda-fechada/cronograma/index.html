@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cronograma Guarda fechada</title>
+<meta name="claude:search" content="Lição de uma página com o cronograma dia a dia das 60 aulas do módulo de guarda fechada de jiu-jitsu para crianças de 10 a 15 anos. Cada aula tem fundamento, técnica e conexão em fluxo, e começa revisando o fluxo da aula anterior. Inclui a aula de 60 minutos minuto a minuto, termos, perguntas e fontes. É um plano de aulas ou currículo de artes marciais.">
+<meta name="color-scheme" content="light">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Oxanium:wght@600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+:root{color-scheme:light;--bg:#FFFFFF;--sub:#F5F7F9;--strong:#1B2632;--ink:#263444;--muted:#4A5D72;--subtle:#677A8E;--line:#E3E8ED;--line2:#CBD3DB;
+--sandbg:#FCFAF7;--sandbd:#E6D5C1;--sandtx:#5B4630;--term:#5A4BD1;--termbg:#ECEAFB;--ok:#2F8A5B;--okbg:#E3F3EA;--bad:#B83A31;--badbg:#FBE6E3;--focus:#3767A8;
+--blue:#3767A8;--amber:#B87A12;--purple:#5A4BD1;--green:#2F8A5B;--teal:#0E7C86;--sand:#8A6A3F;--back:#C9A96E}
+*{box-sizing:border-box;min-width:0}
+html{background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Onest,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+main{max-width:760px;margin:0 auto;padding:40px 16px 80px}
+h1,h2,h3{color:var(--strong);letter-spacing:-0.03em;text-wrap:balance;line-height:1.2}
+h1{font-size:clamp(24px,3.4vw,30px);font-weight:700;margin:0 0 8px}
+h2{font-size:20px;font-weight:600;margin:6px 0 12px}
+.promise{color:var(--muted);margin:0 0 24px;font-size:17px}
+section{margin-top:44px}
+.sh{display:flex;align-items:center;gap:10px;font:600 12px/1 Oxanium,system-ui,sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--c)}
+.sh i{width:26px;height:26px;border-radius:4px;display:grid;place-items:center;background:color-mix(in srgb,var(--c) 12%,transparent)}
+.sh svg{width:16px;height:16px;stroke:var(--c);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.fig{border:1px solid var(--line);border-radius:4px;padding:12px;margin:16px 0;background:var(--bg)}
+.fig svg{display:block;width:100%;height:auto}
+.mono,.num{font-family:"JetBrains Mono",ui-monospace,monospace;font-variant-numeric:tabular-nums}
+.key{background:var(--sandbg);border:1px solid var(--sandbd);border-radius:4px;padding:14px 16px;margin:20px 0;color:var(--sandtx)}
+.key b{font-weight:600}
+.note{color:var(--subtle);font-size:14px}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:12px 0}
+th,td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--line)}
+th{font-weight:500;color:var(--muted);font-size:13px;border-bottom:1px solid var(--line2)}
+td:first-child{color:var(--strong);font-weight:500;white-space:nowrap}
+ol.steps,ul.steps{padding-left:20px}
+ol.steps li,ul.steps li{margin:6px 0}
+dl{margin:0}
+dt{color:var(--term);font-weight:600;margin-top:14px}
+dd{margin:2px 0 0}
+dd .avoid{color:var(--subtle);font-size:14px}
+.q{border:1px solid var(--line);border-radius:4px;padding:14px;margin:14px 0}
+.q p{margin:0 0 10px;color:var(--strong);font-weight:500}
+.q button{display:block;width:100%;text-align:left;font:inherit;font-size:15px;color:var(--ink);background:var(--bg);border:1px solid var(--line2);border-radius:4px;padding:10px 12px;margin:6px 0;cursor:pointer;min-height:44px}
+.q button:hover{background:var(--sub)}
+.q button:focus-visible,a:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+.q button.ok{background:var(--okbg);border-color:var(--ok);color:var(--ok)}
+.q button.bad{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+.q .why{display:none;margin-top:8px;font-size:15px;color:var(--muted)}
+.q.done .why{display:block}
+a{color:var(--blue)}
+.src li{margin:8px 0}
+.next{display:inline-block;font-size:12px;font-weight:500;color:var(--sandtx);background:var(--sandbg);border:1px solid var(--sandbd);border-radius:4px;padding:1px 6px;margin-left:6px}
+@media(max-width:600px){td:first-child{white-space:normal}table{font-size:14px}}
+@media print{.q .why{display:block}.q button{break-inside:avoid}section{break-inside:avoid-page}}
+.pill{display:inline-block;font-size:12px;font-weight:600;border-radius:4px;padding:1px 7px;color:#fff;background:var(--c)}
+details.wk{border:1px solid var(--line);border-radius:4px;margin:10px 0}
+details.wk>summary{cursor:pointer;padding:12px 14px;min-height:44px;font-weight:600;color:var(--strong);list-style:none;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+details.wk>summary::-webkit-details-marker{display:none}
+details.wk>summary::after{content:"+";margin-left:auto;color:var(--subtle);font-weight:500}
+details.wk[open]>summary::after{content:"–"}
+details.wk .in{padding:0 14px 6px}
+.aula{border-top:1px solid var(--line);padding:12px 0}
+.aula h3{font-size:16px;margin:0 0 6px;display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
+.aula h3 .num{color:var(--subtle);font-weight:500}
+.ftc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:6px 0}
+.ftc div{border-left:3px solid var(--c);background:var(--sub);padding:6px 8px;font-size:14.5px;border-radius:0 4px 4px 0}
+.ftc b{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--c)}
+.meta{font-size:14px;color:var(--muted);margin:4px 0}
+.tl{display:flex;gap:2px;margin:16px 0 6px}
+.tl div{border-radius:3px;background:var(--c);color:#fff;font:600 12px/1.25 Onest,system-ui,sans-serif;padding:8px 6px;text-align:center}
+.tl small{display:block;font-weight:400;opacity:.9}
+@media(max-width:600px){.ftc{grid-template-columns:minmax(0,1fr)}.tl{flex-wrap:wrap}.tl div{flex:1 1 30%!important}}
+@media print{details.wk{break-inside:auto}.aula{break-inside:avoid}}
+</style>
+
+</head><body><main>
+<p class="note"><a href="../../../">← CT Tiago Medeiros · início</a></p>
+<h1>Cronograma da guarda fechada: fundamento, técnica e conexão em toda aula</h1>
+<p class="promise">As 60 aulas do módulo, dia a dia, para a turma de 10 a 15 anos. Cada aula ensina um fundamento, uma técnica e uma conexão em fluxo, e a próxima começa revisando esse fluxo.</p>
+<div class="fig" role="img" aria-label="Mapa: a aula anterior deixa um fluxo, que é revisado na rodada livre no começo da aula seguinte; a aula ensina fundamento, técnica e conexão; o específico testa em jogo; o fluxo novo segue para a próxima aula.">
+<svg viewBox="0 0 720 200" xmlns="http://www.w3.org/2000/svg" font-family="Onest, system-ui, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#677A8E"/></marker></defs>
+<g font-size="13" text-anchor="middle">
+<rect x="4" y="70" width="110" height="56" rx="4" fill="#F5F7F9" stroke="#CBD3DB"/><text x="59" y="94" font-weight="600" fill="#1B2632">Aula anterior</text><text x="59" y="112" fill="#4A5D72" font-size="12">deixa um fluxo</text>
+<rect x="136" y="70" width="110" height="56" rx="4" fill="#F5F7F9" stroke="#CBD3DB"/><text x="191" y="94" font-weight="600" fill="#1B2632">Rodada livre</text><text x="191" y="112" fill="#4A5D72" font-size="12">revisão · 5 min</text>
+<rect x="268" y="14" width="300" height="172" rx="4" fill="#FCFAF7" stroke="#C9A96E" stroke-width="1.5"/>
+<text x="418" y="38" font-weight="600" fill="#5B4630">Aula de hoje</text>
+<rect x="284" y="52" width="268" height="30" rx="4" fill="#E9EFF7" stroke="#3767A8"/><text x="418" y="72" fill="#1B2632">Fundamento</text>
+<rect x="284" y="88" width="268" height="30" rx="4" fill="#EEECFB" stroke="#5A4BD1"/><text x="418" y="108" fill="#1B2632">Técnica</text>
+<rect x="284" y="124" width="268" height="30" rx="4" fill="#E3F3EA" stroke="#2F8A5B"/><text x="418" y="144" fill="#1B2632">Conexão (fluxo)</text>
+<text x="418" y="174" fill="#5B4630" font-size="12">drills e jogo do específico</text>
+<rect x="590" y="70" width="126" height="56" rx="4" fill="#F5F7F9" stroke="#CBD3DB"/><text x="653" y="94" font-weight="600" fill="#1B2632">Próxima aula</text><text x="653" y="112" fill="#4A5D72" font-size="12">revisa este fluxo</text>
+</g>
+<g stroke="#677A8E" stroke-width="1.5" marker-end="url(#a)"><line x1="116" y1="98" x2="133" y2="98"/><line x1="248" y1="98" x2="265" y2="98"/><line x1="570" y1="98" x2="587" y2="98"/></g>
+</svg></div>
+<section><div class="sh" style="--c:var(--blue)"><i><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="3"/><path d="M5 21v-2a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v2"/></svg></i>O cenário</div><h2>Segunda-feira, aula 2 do módulo</h2>
+<p>A turma é uma só, de <span class="num">10</span> a <span class="num">15</span> anos. Na sexta, aula 1, o <b>Pedro</b> (11 anos) e a <b>Júlia</b> (14 anos) aprenderam a fechar a guarda. A meta do módulo é o fluxo <b>guarda fechada → tesourinha → montada → armlock</b>.</p>
+<p class="note">Pedro e Júlia são alunos de exemplo.</p></section>
+<section><div class="sh" style="--c:var(--bad)"><i><svg viewBox="0 0 24 24"><path d="M12 9v4M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg></i>O que dá errado</div><h2>Uma técnica por aula, sem revisão</h2>
+<p>No plano anterior os pilares vinham em blocos: 15 aulas só de fundamento, depois 25 de técnica, depois a conexão. Veja o que isso faz com o Pedro e a Júlia:</p>
+<ol class="steps">
+<li><b>Aula 2.</b> O professor começa direto no tema novo. O Pedro já não lembra como cruzar os pés na guarda; ninguém retomou a aula 1.</li>
+<li><b>Aulas 2 a 15.</b> Duas semanas só de controle. A Júlia, com 14 anos, quer raspar e finalizar, e começa a perder o interesse.</li>
+<li><b>Aula 16.</b> Chega a tesoura. A quebra de postura da aula 2 ficou para trás, e cada coisa foi treinada sozinha.</li>
+<li><b>Aula 42.</b> Só aqui o fluxo tesoura → montada → armlock aparece inteiro, pela primeira vez, faltando 18 aulas para o fim do módulo.</li>
+</ol></section>
+<section><div class="sh" style="--c:var(--amber)"><i><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></i>Por que dá errado</div><h2>Três buracos, cada um com uma causa</h2>
+<table><thead><tr><th>O que aconteceu</th><th>A causa</th></tr></thead><tbody>
+<tr><td>Esqueceu a aula anterior</td><td>Nenhum momento da aula foi para retomar o que veio antes. Sem retomada, o movimento some em poucos dias.</td></tr>
+<tr><td>A turma perdeu o interesse</td><td>Semanas de controle sem raspar nem finalizar. Para 10 a 15 anos, o porquê do controle aparece quando ele leva a uma técnica.</td></tr>
+<tr><td>O fluxo chegou tarde</td><td>A conexão ficou para o último terço do módulo. O aluno treinou peças soltas por 40 aulas.</td></tr>
+</tbody></table>
+<p>As escolas grandes não separam assim. Na Gracie Barra Kids a aula costuma ter duas técnicas, luta e às vezes jogos; numa proposta de aula kids de uma unidade Alliance, cada aula tem uma posição de defesa com saídas e uma de ataque, seguidas de jogos de posição.</p></section>
+<section><div class="sh" style="--c:var(--purple)"><i><svg viewBox="0 0 24 24"><path d="M4 7V4h16v3M9 20h6M12 4v16"/></svg></i>O nome</div><h2>Aula em fluxo, com revisão em espiral</h2>
+<p>Sim, faz sentido. A solução é a <b>aula em fluxo</b>: toda aula tem os três pilares, um <b>fundamento</b>, uma <b>técnica</b> e uma <b>conexão</b>, e a conexão é treinada como um fluxo contínuo em dupla. A aula seguinte começa com uma <b>rodada livre de revisão</b> desse fluxo.</p>
+<div class="key"><b>Ideia-chave.</b> Os pilares deixam de ser fases do módulo e passam a ser partes de cada aula. O módulo continua avançando por semanas, mas cada aula fecha um fluxo completo, e cada fluxo volta na aula seguinte. Assim o mesmo conteúdo aparece muitas vezes, cada vez com uma camada a mais.</div>
+<p>Um ajuste importante: nas primeiras semanas a conexão é curta (duas peças, como tesoura → montada). Ela cresce ao longo do módulo até o fluxo inteiro sob resistência.</p></section>
+<section><div class="sh" style="--c:var(--green)"><i><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></i>Como resolve</div><h2>A aula de 60 minutos, minuto a minuto</h2>
+<div class="tl" role="img" aria-label="Linha do tempo da aula: preparação 10, em pé 10, fundamento 6, técnica 7, conexão 7, específico 15, fechamento 5 minutos."><div style="--c:var(--blue);flex:10">Preparação<small>10 min</small></div><div style="--c:var(--amber);flex:10">Em pé<small>10 min</small></div><div style="--c:var(--blue);flex:6">Fund.<small>6 min</small></div><div style="--c:var(--purple);flex:7">Técnica<small>7 min</small></div><div style="--c:var(--green);flex:7">Conexão<small>7 min</small></div><div style="--c:var(--teal);flex:15">Específico<small>15 min</small></div><div style="--c:var(--sand);flex:5">Fim<small>5 min</small></div></div>
+<table><thead><tr><th>Bloco</th><th>O que acontece</th></tr></thead><tbody>
+<tr><td>Preparação · 10</td><td>Acolhida e valores (1 min), movimentos-base (4 min) e a <b>rodada livre de revisão</b> (5 min): em dupla, sem resistência, cada um repete o fluxo da aula anterior, trocando de papel a cada minuto.</td></tr>
+<tr><td>Técnica em pé · 10</td><td>Postura, pegadas e puxar para a guarda. O tema muda por semana.</td></tr>
+<tr><td>Técnica no chão · 20</td><td>Fundamento (6 min, drill de 5 a 10 repetições por lado), técnica (7 min, mesmo drill) e conexão (7 min, o fluxo contínuo: quem termina volta ao começo, e troca de papel a cada minuto).</td></tr>
+<tr><td>Específico · 15</td><td>Jogo de luta de posição na guarda fechada. Rodadas de 30 s a 1 min; quem perde troca com o próximo da fila.</td></tr>
+<tr><td>Fechamento · 5</td><td>Volta à calma, cumprimento e o recado do dia: qual é o fluxo de hoje, que abre a próxima aula.</td></tr>
+</tbody></table>
+<h2>As 60 aulas, dia a dia</h2><p>Cinco aulas por semana, durante 12 semanas. A sexta-feira é revisão da semana, com o fluxo completo. Abra cada semana.</p>
+<details class="wk" open><summary>Semana 1 · Fechar, quebrar e o primeiro fluxo <span class="note num">aulas 001–005</span></summary><div class="in"><p class="meta"><b>Técnica em pé da semana:</b> Postura e base em pé; deslocar sem cruzar os pés.</p>
+<div class="aula"><h3><span class="num">AULA 001</span>Guarda fechada → tesoura → chegar na montada</h3>
+<p class="meta"><b>Revisão (rodada livre):</b> rodada livre na guarda fechada, para o professor ver o nível de cada um</p>
+<div class="ftc"><div style="--c:var(--blue)"><b>Fundamento</b>Fechar a guarda sem espremer as costelas</div><div style="--c:var(--purple)"><b>Técnica</b>Raspagem tesoura, forma básica, sem resistência</div><div style="--c:var(--green)"><b>Conexão</b>Guarda fechada → tesoura → chegar na montada</div></div>
+<p class="meta"><b>Específico:</b> Fecha a porta</p></div>
+<div class="aula"><h3><span class="num">AULA 002</span>Quebrar a postura → tesoura → montada</h3>
+<p class="meta"><b>Revisão (rodada livre):</b> Guarda fechada → tesoura → chegar na montada</p>
+<div class="ftc"><div style="--c:var(--blue)"><b>Fundamento</b>Quebrar a postura com joelhos e gola</div><div style="--c:var(--purple)"><b>Técnica</b>Tesoura com pegada de gola e manga</div><div style="--c:var(--green)"><b>Conexão</b>Quebrar a postura → tesoura → montada</div></div>
+<p class="meta"><b>Específico:</b> Quebra a postura</p></div>
+<div class="aula"><h3><span class="num">AULA 003</span>Guarda → tesoura → montada estabilizada 3 s</h3>
+<p class="meta"><b>Revisão (rodada livre):</b> Quebrar a postura → tesoura → montada</p>
+<div class="ftc"><div style="--c:var(--blue)"><b>Fundamento</b>Montada baixa: estabilizar 3 s</div><div style="--c:var(--purple)"><b>Técnica</b>Tesoura caindo direto na montada</div><div style="--c:var(--green)"><b>Conexão</b>Guarda → tesoura → montada estabilizada 3 s</div></div>
+<p class="meta"><b>Específico:</b> Vira-vira (só tesoura)</p></div>
+<div class="aula"><h3><span class="num">AULA 004</span>Montada baixa → montada alta → armlock</h3>
+<p class="meta"><b>Revisão (rodada livre):</b> Guarda → tesoura → montada estabilizada 3 s</p>
+<div class="ftc"><div style="--c:var(--blue)"><b>Fundamento</b>Montada alta e controle do braço</div><div style="--c:var(--purple)"><b>Técnica</b>Armlock da montada</div><div style="--c:var(--green)"><b>Conexão</b>Montada baixa → montada alta → armlock</div></div>
+<p class="meta"><b>Específico:</b> Rei da montada</p></div>
+<div class="aula"><h3><span class="num">AULA 005</span>Fluxo completo: guarda → quebra → tesoura → montada → armlock</h3>
+<p class="meta"><b>Revisão (rodada livre):</b> Montada baixa → montada alta → armlock</p>
+<div class="ftc"><div style="--c:var(--blue)"><b>Fundamento</b>Revisão da semana</div><div style="--c:var(--purple)"><b>Técnica</b>Revisão: tesoura e armlock da montada</div><div style="--c:var(--green)"><b>Conexão</b>Fluxo completo: guarda → quebra → tesoura → montada → armlock</div></div>
+<p class="meta"><b>Específico:</b> Missão em cadeia</p></div>
+</div></details>
+<details class="wk"><summary>Semana 2 · Controle na guarda e armlock da guarda <span class="note num">aulas 006–010</span></summary><div class="in"><p class="meta"><b>Técnica em pé da semana:</b> Pegada de gola e manga em pé.</p>
+<div class="aula"><h3><span class="num">AULA 006</span>Quebrar → colar → armlock da guarda</h3>
+<p class="meta"><b>Revisão (rodada livre):</b> Fluxo completo: guarda → quebra → tesoura → montada → armlock</p>
+<div class="ftc"><div style="--c:var(--blue)"><b>Fundamento</b>Cola no peito: abraçar cabeça e braço</div><div style="--c:var(--purple)"><b>Técnica</b>Armlock da guarda</div><div style="--c:var(--green)"><b>Conexão</b>Quebrar → colar → armlock da guarda</div></div>
+<p class="meta"><b>Específico:</b> Cola no peito</p></div>
+<div class="aula"><h3><span class="num">AULA 007</span>Pegada na manga → armlock; se tira o braço → tesoura</h3>
+<p class="meta"><b>Revisão (rodada livre):</b> Quebrar → colar → armlock da guarda</p>
+<div class="ftc"><div style="--c:var(--blue)"><b>Fundamento</b>Pegadas da guarda: manga e gola cruzada</div><div style="--c:var(--purple)"><b>Técnica</b>Armlock da guarda: polegar para cima, soltar no tapinha</div><div style="--c:var(--green)"><b>Conexão</b>Pegada na manga → armlock; se tira o braço → tesoura</div></div>
+<p class="meta"><b>Específico:</b> Guerra de pegadas</p></div>
+<div class="aula"><h3><span class="num">AULA 008</span>Ângulo → prender o braço → armlock</h3>
+<p class="meta"><b>Revisão (rodada livre):</b> Pegada na manga → armlock; se tira o braço → tesoura</p>
+<div class="ftc"><div style="--c:var(--blue)"><b>Fundamento</b>Criar ângulo com fuga de quadril</div><div style="--c:var(--purple)"><b>Técnica</b>Armlock com ângulo</div><div style="--c:var(--green)"><b>Conexão</b>Ângulo → prender o braço → armlock</div></div>
+<p class="meta"><b>Específico:</b> Caça ao ângulo</p></div>
+<div class="aula"><h3><span class="num">AULA 009</span>Um ataca o armlock, o outro defende e recupera a postura; troca</h3>
+<p class="meta"><b>Revisão (rodada livre):</b> Ângulo → prender o braço → armlock</p>
+<div class="ftc"><div style="--c:var(--blue)"><b>Fundamento</b>Por cima: postura e base</div><div style="--c:var(--purple)"><b>Técnica</b>Defesa do armlock: cotovelo para dentro, empilhar</div><div style="--c:var(--green)"><b>Conexão</b>Um ataca o armlock, o outro defende e recupera a postura; troca</div></div>
+<p class="meta"><b>Específico:</b> Caça ao braço</p></div>
+<div class="aula"><h3><span class="num">AULA 010</span>Guarda → tesoura → montada → armlock, e guarda → armlock</h3>
+<p class="meta"><b>Revisão (rodada livre):</b> Um ataca o armlock, o outro defende e recupera a postura; troca</p>
+<div class="ftc"><div style="--c:var(--blue)"><b>Fundamento</b>Revisão da semana</div><div style="--c:var(--purple)"><b>Técnica</b>Revisão: armlock da guarda e da montada</div><div style="--c:var(--green)"><b>Conexão</b>Guarda → tesoura → montada → armlock, e guarda → armlock</div></div>
+<p class="meta"><b>Específico:</b> Escolha o caminho</p></div>
+</div></details>
+<details class="wk"><summary>Semana 3 · Raspagem de quadril e kimura <span class="note num">aulas 011–015</span></summary><div class="in"><p class="meta"><b>Técnica em pé da semana:</b> Quebra de pegada em pé.</p>
+<div class="aula"><h3><span class="num">AULA 011</span>Sentar → quadril → montada</h3>
+<p class="meta"><b>Revisão (rodada livre):</b> Guarda → tesoura → montada → armlock, e guarda → armlock</p>
+<div class="ftc"><div style="--c:var(--blue)"><b>Fundamento</b>Sentar na guarda com apoio da mão</div><div style="--c:var(--purple)"><b>Técnica</b>Raspagem de quadril</div><div style="--c:var(--green)"><b>Conexão</b>Sentar → quadril → montada</div></div>
+<p class="meta"><b>Específico:</b> Senta e encosta</p></div>
+<div class="aula"><h3><span class="num">AULA 012</span>Parceiro posta a mão → sentar → kimura</h3>
+<p class="meta"><b>Revisão (rodada livre):</b> Sentar → quadril → montada</p>
+<div class="ftc"><div style="--c:var(--blue)"><b>Fundamento</b>Prender o punho do parceiro</div><div style="--c:var(--purple)"><b>Técnica</b>Kimura da guarda</div><div style="--c:var(--green)"><b>Conexão</b>Parceiro posta a mão → sentar → kimura</div></div>
+<p class="meta"><b>Específico:</b> Caça ao braço (kimura)</p></div>
+<div class="aula"><h3><span class="num">AULA 013</span>Parceiro recupera a postura → quadril → montada → armlock</h3>
+<p class="meta"><b>Revisão (rodada livre):</b> Parceiro posta a mão → sentar → kimura</p>
+<div class="ftc"><div style="--c:var(--blue)"><b>Fundamento</b>Por cima: recuperar a postura</div><div style="--c:var(--purple)"><b>Técnica</b>Quadril contra postura alta</div><div style="--c:var(--green)"><b>Conexão</b>Parceiro recupera a postura → quadril → montada → armlock</div></div>
+<p class="meta"><b>Específico:</b> Senta e vira</p></div>
+<div class="aula"><h3><span class="num">AULA 014</span>Kimura → parceiro puxa o braço → quadril → montada</h3>
+<p class="meta"><b>Revisão (rodada livre):</b> Parceiro recupera a postura → quadril → montada → armlock</p>
+<div class="ftc"><div style="--c:var(--blue)"><b>Fundamento</b>Por cima: base contra raspagem</div><div style="--c:var(--purple)"><b>Técnica</b>Kimura defendida → raspagem de quadril</div><div style="--c:var(--green)"><b>Conexão</b>Kimura → parceiro puxa o braço → quadril → montada</div></div>
+<p class="meta"><b>Específico:</b> Escolha o caminho</p></div>
+<div class="aula"><h3><span class="num">AULA 015</span>Fluxo livre: cada dupla escolhe um dos fluxos das semanas 1 a 3</h3>
+<p class="meta"><b>Revisão (rodada livre):</b> Kimura → parceiro puxa o braço → quadril → montada</p>
+<div class="ftc"><div style="--c:var(--blue)"><b>Fundamento</b>Revisão + checklist 1</div><div style="--c:var(--purple)"><b>Técnica</b>Revisão: tesoura, quadril, armlock, kimura</div><div style="--c:var(--green)"><b>Conexão</b>Fluxo livre: cada dupla escolhe um dos fluxos das semanas 1 a 3</div></div>
+<p class="meta"><b>Específico:</b> Rei da guarda: Escolha o caminho</p></div>
+</div></details>
+<details class="wk"><summary>Semana 4 · Estrangulamentos e ataques da montada <span class="note num">aulas 016–020</span></summary><div class="in"><p class="meta"><b>Técnica em pé da semana:</b> Puxar para a guarda com segurança: pegada, sentar e fechar. Nunca pular.</p>
+<div class="aula"><h3><span class="num">AULA 016</span>Quebrar → colar → cruzado</h3>
+<p class="meta"><b>Revisão (rodada livre):</b> Fluxo livre: cada dupla escolhe um dos fluxos das semanas 1 a 3</p>
+<div class="ftc"><div style="--c:var(--blue)"><b>Fundamento</b>Gola profunda com a postura quebrada</div><div style="--c:var(--purple)"><b>Técnica</b>Estrangulamento cruzado da guarda</div><div style="--c:var(--green)"><b>Conexão</b>Quebrar → colar → cruzado</div></div>
+<p class="meta"><b>Específico:</b> Caça à gola</p></div>
+<div class="aula"><h3><span class="num">AULA 017</span>Tesoura → montada → gola</h3>
+<p class="meta"><b>Revisão (rodada livre):</b> Quebrar → colar → cruzado</p>
+<div class="ftc"><div style="--c:var(--blue)"><b>Fundamento</b>Montada alta com joelhos colados</div><div style="--c:var(--purple)"><b>Técnica</b>Estrangulamento de gola na montada</div><div style="--c:var(--green)"><b>Conexão</b>Tesoura → montada → gola</div></div>
+<p class="meta"><b>Específico:</b> Rei da montada</p></div>
+<div class="aula"><h3><span class="num">AULA 018</span>Cruzado → parceiro empurra e estica o braço → armlock</h3>
+<p class="meta"><b>Revisão (rodada livre):</b> Tesoura → montada → gola</p>
+<div class="ftc"><div style="--c:var(--blue)"><b>Fundamento</b>Por cima: proteger a gola</div><div style="--c:var(--purple)"><b>Técnica</b>Defesa do cruzado</div><div style="--c:var(--green)"><b>Conexão</b>Cruzado → parceiro empurra e estica o braço → armlock</div></div>
+<p class="meta"><b>Específico:</b> Caça à gola</p></div>
+<div class="aula"><h3><span class="num">AULA 019</span>Quadril → montada → gola → armlock</h3>
+<p class="meta"><b>Revisão (rodada livre):</b> Cruzado → parceiro empurra e estica o braço → armlock</p>
+<div class="ftc"><div style="--c:var(--blue)"><b>Fundamento</b>Base na montada contra o upa</div><div style="--c:var(--purple)"><b>Técnica</b>Quadril caindo montado</div><div style="--c:var(--green)"><b>Conexão</b>Quadril → montada → gola → armlock</div></div>
+<p class="meta"><b>Específico:</b> Missão em cadeia</p></div>
+<div class="aula"><h3><span class="num">AULA 020</span>Puxar para a guarda → quebrar → tesoura → montada → gola</h3>
+<p class="meta"><b>Revisão (rodada livre):</b> Quadril → montada → gola → armlock</p>
+<div class="ftc"><div style="--c:var(--blue)"><b>Fundamento</b>Revisão da semana</div><div style="--c:var(--purple)"><b>Técnica</b>Revisão: cruzado e gola na montada</div><div style="--c:var(--green)"><b>Conexão</b>Puxar para a guarda → quebrar → tesoura → montada → gola</div></div>
+<p class="meta"><b>Específico:</b> Escolha o caminho</p></div>
+</div></details>
+<details class="wk"><summary>Semana 5 · Reposição de guarda <span class="note num">aulas 021–025</span></summary><div class="in"><p class="meta"><b>Técnica em pé da semana:</b> Queda para trás com segurança, com pegada, terminando de guarda.</p>
+<div class="aula"><h3><span class="num">AULA 021</span>Parceiro abre → repõe → fecha → quebra a postura</h3>
+<p class="meta"><b>Revisão (rodada livre):</b> Puxar para a guarda → quebrar → tesoura → montada → gola</p>
+<div class="ftc"><div style="--c:var(--blue)"><b>Fundamento</b>Pés no quadril do parceiro</div><div style="--c:var(--purple)"><b>Técnica</b>Reposição: parceiro abre a guarda de joelhos</div><div style="--c:var(--green)"><b>Conexão</b>Parceiro abre → repõe → fecha → quebra a postura</div></div>
+<p class="meta"><b>Específico:</b> Volta pra casa</p></div>
+<div class="aula"><h3><span class="num">AULA 022</span>Parceiro levanta → repõe → fecha → tesoura</h3>
+<p class="meta"><b>Revisão (rodada livre):</b> Parceiro abre → repõe → fecha → quebra a postura</p>
+<div class="ftc"><div style="--c:var(--blue)"><b>Fundamento</b>Fuga de quadril deitado</div><div style="--c:var(--purple)"><b>Técnica</b>Reposição: parceiro em pé</div><div style="--c:var(--green)"><b>Conexão</b>Parceiro levanta → repõe → fecha → tesoura</div></div>
+<p class="meta"><b>Específico:</b> Volta pra casa (em pé)</p></div>
+<div class="aula"><h3><span class="num">AULA 023</span>Parceiro tenta passar → enquadra → repõe → fecha</h3>
+<p class="meta"><b>Revisão (rodada livre):</b> Parceiro levanta → repõe → fecha → tesoura</p>
+<div class="ftc"><div style="--c:var(--blue)"><b>Fundamento</b>Enquadrar: braços como escudo</div><div style="--c:var(--purple)"><b>Técnica</b>Reposição contra a passagem para o lado</div><div style="--c:var(--green)"><b>Conexão</b>Parceiro tenta passar → enquadra → repõe → fecha</div></div>
+<p class="meta"><b>Específico:</b> Não deixa passar</p></div>
+<div class="aula"><h3><span class="num">AULA 024</span>Abre e fecha: cima abre, baixo repõe e raspa de quadril; troca</h3>
+<p class="meta"><b>Revisão (rodada livre):</b> Parceiro tenta passar → enquadra → repõe → fecha</p>
+<div class="ftc"><div style="--c:var(--blue)"><b>Fundamento</b>Por cima: abrir a guarda de joelhos</div><div style="--c:var(--purple)"><b>Técnica</b>Reposição na segunda tentativa</div><div style="--c:var(--green)"><b>Conexão</b>Abre e fecha: cima abre, baixo repõe e raspa de quadril; troca</div></div>
+<p class="meta"><b>Específico:</b> Abre a porta</p></div>
+<div class="aula"><h3><span class="num">AULA 025</span>Repõe → fecha → tesoura → montada → armlock</h3>
+<p class="meta"><b>Revisão (rodada livre):</b> Abre e fecha: cima abre, baixo repõe e raspa de quadril; troca</p>
+<div class="ftc"><div style="--c:var(--blue)"><b>Fundamento</b>Revisão da semana</div><div style="--c:var(--purple)"><b>Técnica</b>Revisão: três reposições</div><div style="--c:var(--green)"><b>Conexão</b>Repõe → fecha → tesoura → montada → armlock</div></div>
+<p class="meta"><b>Específico:</b> Volta pra casa + Vira-vira</p></div>
+</div></details>
+<details class="wk"><summary>Semana 6 · Raspagem de pêndulo <span class="note num">aulas 026–030</span></summary><div class="in"><p class="meta"><b>Técnica em pé da semana:</b> Puxar para a guarda e fechar já quebrando a postura.</p>
+<div class="aula"><h3><span class="num">AULA 026</span>Pegada → pêndulo → montada</h3>
+<p class="meta"><b>Revisão (rodada livre):</b> Repõe → fecha → tesoura → montada → armlock</p>
+<div class="ftc"><div style="--c:var(--blue)"><b>Fundamento</b>Pegada de manga e perna</div><div style="--c:var(--purple)"><b>Técnica</b>Raspagem de pêndulo (balança)</div><div style="--c:var(--green)"><b>Conexão</b>Pegada → pêndulo → montada</div></div>
+<p class="meta"><b>Específico:</b> Vira-vira (só pêndulo)</p></div>
+<div class="aula"><h3><span class="num">AULA 027</span>Ângulo → pêndulo → montada → armlock</h3>
+<p class="meta"><b>Revisão (rodada livre):</b> Pegada → pêndulo → montada</p>
+<div class="ftc"><div style="--c:var(--blue)"><b>Fundamento</b>Ângulo para o pêndulo</div><div style="--c:var(--purple)"><b>Técnica</b>Pêndulo com ângulo</div><div style="--c:var(--green)"><b>Conexão</b>Ângulo → pêndulo → montada → armlock</div></div>
+<p class="meta"><b>Específico:</b> Vira-vira (só pêndulo)</p></div>
+<div class="aula"><h3><span class="num">AULA 028</span>Tesoura → parceiro joga o peso para trás → pêndulo → montada</h3>
+<p class="meta"><b>Revisão (rodada livre):</b> Ângulo → pêndulo → montada → armlock</p>
+<div class="ftc"><div style="--c:var(--blue)"><b>Fundamento</b>Ler o peso do parceiro</div><div style="--c:var(--purple)"><b>Técnica</b>Tesoura defendida → pêndulo</div><div style="--c:var(--green)"><b>Conexão</b>Tesoura → parceiro joga o peso para trás → pêndulo → montada</div></div>
+<p class="meta"><b>Específico:</b> Vira-vira</p></div>
+<div class="aula"><h3><span class="num">AULA 029</span>Cima defende uma raspagem → baixo troca para outra</h3>
+<p class="meta"><b>Revisão (rodada livre):</b> Tesoura → parceiro joga o peso para trás → pêndulo → montada</p>
+<div class="ftc"><div style="--c:var(--blue)"><b>Fundamento</b>Por cima: postar a mão contra a raspagem</div><div style="--c:var(--purple)"><b>Técnica</b>Defesa de raspagem por cima</div><div style="--c:var(--green)"><b>Conexão</b>Cima defende uma raspagem → baixo troca para outra</div></div>
+<p class="meta"><b>Específico:</b> Vira-vira (foco em quem está por cima)</p></div>
+<div class="aula"><h3><span class="num">AULA 030</span>Três raspagens em fluxo, uma atrás da outra, terminando montado</h3>
+<p class="meta"><b>Revisão (rodada livre):</b> Cima defende uma raspagem → baixo troca para outra</p>
+<div class="ftc"><div style="--c:var(--blue)"><b>Fundamento</b>Revisão da semana</div><div style="--c:var(--purple)"><b>Técnica</b>Revisão: tesoura, quadril e pêndulo</div><div style="--c:var(--green)"><b>Conexão</b>Três raspagens em fluxo, uma atrás da outra, terminando montado</div></div>
+<p class="meta"><b>Específico:</b> Vira-vira</p></div>
+</div></details>
+<details class="wk"><summary>Semana 7 · Triângulo <span class="note num">aulas 031–035</span></summary><div class="in"><p class="meta"><b>Técnica em pé da semana:</b> Sprawl básico contra a entrada nas pernas.</p>
+<div class="aula"><h3><span class="num">AULA 031</span>Quebrar → um braço dentro → triângulo</h3>
+<p class="meta"><b>Revisão (rodada livre):</b> Três raspagens em fluxo, uma atrás da outra, terminando montado</p>
+<div class="ftc"><div style="--c:var(--blue)"><b>Fundamento</b>Um braço dentro, um fora</div><div style="--c:var(--purple)"><b>Técnica</b>Triângulo da guarda, sem puxar a cabeça</div><div style="--c:var(--green)"><b>Conexão</b>Quebrar → um braço dentro → triângulo</div></div>
+<p class="meta"><b>Específico:</b> Caça ao triângulo</p></div>
+<div class="aula"><h3><span class="num">AULA 032</span>Triângulo → ângulo → finalizar só com pernas e quadril</h3>
+<p class="meta"><b>Revisão (rodada livre):</b> Quebrar → um braço dentro → triângulo</p>
+<div class="ftc"><div style="--c:var(--blue)"><b>Fundamento</b>Ângulo no triângulo</div><div style="--c:var(--purple)"><b>Técnica</b>Triângulo: ajuste com joelhos e quadril</div><div style="--c:var(--green)"><b>Conexão</b>Triângulo → ângulo → finalizar só com pernas e quadril</div></div>
+<p class="meta"><b>Específico:</b> Caça ao triângulo</p></div>
+<div class="aula"><h3><span class="num">AULA 033</span>Armlock → parceiro tira o braço → triângulo</h3>
+<p class="meta"><b>Revisão (rodada livre):</b> Triângulo → ângulo → finalizar só com pernas e quadril</p>
+<div class="ftc"><div style="--c:var(--blue)"><b>Fundamento</b>Prender o braço</div><div style="--c:var(--purple)"><b>Técnica</b>Armlock defendido → triângulo</div><div style="--c:var(--green)"><b>Conexão</b>Armlock → parceiro tira o braço → triângulo</div></div>
+<p class="meta"><b>Específico:</b> Escolha o caminho</p></div>
+<div class="aula"><h3><span class="num">AULA 034</span>Triângulo → parceiro levanta a postura → armlock</h3>
+<p class="meta"><b>Revisão (rodada livre):</b> Armlock → parceiro tira o braço → triângulo</p>
+<div class="ftc"><div style="--c:var(--blue)"><b>Fundamento</b>Por cima: postura contra o triângulo</div><div style="--c:var(--purple)"><b>Técnica</b>Triângulo defendido → armlock</div><div style="--c:var(--green)"><b>Conexão</b>Triângulo → parceiro levanta a postura → armlock</div></div>
+<p class="meta"><b>Específico:</b> Sobrevive</p></div>
+<div class="aula"><h3><span class="num">AULA 035</span>Cruzado → armlock → triângulo</h3>
+<p class="meta"><b>Revisão (rodada livre):</b> Triângulo → parceiro levanta a postura → armlock</p>
+<div class="ftc"><div style="--c:var(--blue)"><b>Fundamento</b>Revisão da semana</div><div style="--c:var(--purple)"><b>Técnica</b>Revisão: triângulo e armlock</div><div style="--c:var(--green)"><b>Conexão</b>Cruzado → armlock → triângulo</div></div>
+<p class="meta"><b>Específico:</b> Escolha o caminho</p></div>
+</div></details>
+<details class="wk"><summary>Semana 8 · Cadeias de ataque <span class="note num">aulas 036–040</span></summary><div class="in"><p class="meta"><b>Técnica em pé da semana:</b> Jogo de pegadas em pé: quem fizer duas pegadas primeiro ganha.</p>
+<div class="aula"><h3><span class="num">AULA 036</span>Pegada → armlock ↔ triângulo, sem soltar a guarda</h3>
+<p class="meta"><b>Revisão (rodada livre):</b> Cruzado → armlock → triângulo</p>
+<div class="ftc"><div style="--c:var(--blue)"><b>Fundamento</b>Pegadas que preparam dois ataques</div><div style="--c:var(--purple)"><b>Técnica</b>Ataque duplo: armlock e triângulo</div><div style="--c:var(--green)"><b>Conexão</b>Pegada → armlock ↔ triângulo, sem soltar a guarda</div></div>
+<p class="meta"><b>Específico:</b> Escolha o caminho</p></div>
+<div class="aula"><h3><span class="num">AULA 037</span>Kimura → quadril → kimura de novo, conforme a reação</h3>
+<p class="meta"><b>Revisão (rodada livre):</b> Pegada → armlock ↔ triângulo, sem soltar a guarda</p>
+<div class="ftc"><div style="--c:var(--blue)"><b>Fundamento</b>Sentar e voltar</div><div style="--c:var(--purple)"><b>Técnica</b>Kimura ↔ raspagem de quadril</div><div style="--c:var(--green)"><b>Conexão</b>Kimura → quadril → kimura de novo, conforme a reação</div></div>
+<p class="meta"><b>Específico:</b> Escolha o caminho</p></div>
+<div class="aula"><h3><span class="num">AULA 038</span>Repõe → fecha → tesoura → montada → armlock</h3>
+<p class="meta"><b>Revisão (rodada livre):</b> Kimura → quadril → kimura de novo, conforme a reação</p>
+<div class="ftc"><div style="--c:var(--blue)"><b>Fundamento</b>Reposição como começo do ataque</div><div style="--c:var(--purple)"><b>Técnica</b>Reposição + raspagem</div><div style="--c:var(--green)"><b>Conexão</b>Repõe → fecha → tesoura → montada → armlock</div></div>
+<p class="meta"><b>Específico:</b> Volta pra casa + Vira-vira</p></div>
+<div class="aula"><h3><span class="num">AULA 039</span>Postura → solta as pegadas → abre a guarda</h3>
+<p class="meta"><b>Revisão (rodada livre):</b> Repõe → fecha → tesoura → montada → armlock</p>
+<div class="ftc"><div style="--c:var(--blue)"><b>Fundamento</b>Por cima: postura e quebra de pegada</div><div style="--c:var(--purple)"><b>Técnica</b>Por cima: abrir a guarda de joelhos com segurança</div><div style="--c:var(--green)"><b>Conexão</b>Postura → solta as pegadas → abre a guarda</div></div>
+<p class="meta"><b>Específico:</b> Abre a porta</p></div>
+<div class="aula"><h3><span class="num">AULA 040</span>Cada aluno mostra uma raspagem, uma reposição e uma finalização em fluxo</h3>
+<p class="meta"><b>Revisão (rodada livre):</b> Postura → solta as pegadas → abre a guarda</p>
+<div class="ftc"><div style="--c:var(--blue)"><b>Fundamento</b>Revisão + checklist 2</div><div style="--c:var(--purple)"><b>Técnica</b>Revisão: todas as técnicas</div><div style="--c:var(--green)"><b>Conexão</b>Cada aluno mostra uma raspagem, uma reposição e uma finalização em fluxo</div></div>
+<p class="meta"><b>Específico:</b> Rei da guarda: Escolha o caminho</p></div>
+</div></details>
+<details class="wk"><summary>Semana 9 · Fluxos contra resistência <span class="note num">aulas 041–045</span></summary><div class="in"><p class="meta"><b>Técnica em pé da semana:</b> Pegada → puxar para a guarda → armar a tesoura.</p>
+<div class="aula"><h3><span class="num">AULA 041</span>Tesoura → montada → armlock com resistência</h3>
+<p class="meta"><b>Revisão (rodada livre):</b> Cada aluno mostra uma raspagem, uma reposição e uma finalização em fluxo</p>
+<div class="ftc"><div style="--c:var(--blue)"><b>Fundamento</b>Controle contra parceiro que reage</div><div style="--c:var(--purple)"><b>Técnica</b>Tesoura com 30%, 50% e 70% de resistência</div><div style="--c:var(--green)"><b>Conexão</b>Tesoura → montada → armlock com resistência</div></div>
+<p class="meta"><b>Específico:</b> Missão em cadeia</p></div>
+<div class="aula"><h3><span class="num">AULA 042</span>Quadril → montada → gola com resistência</h3>
+<p class="meta"><b>Revisão (rodada livre):</b> Tesoura → montada → armlock com resistência</p>
+<div class="ftc"><div style="--c:var(--blue)"><b>Fundamento</b>Sentar contra parceiro que empurra</div><div style="--c:var(--purple)"><b>Técnica</b>Quadril com resistência progressiva</div><div style="--c:var(--green)"><b>Conexão</b>Quadril → montada → gola com resistência</div></div>
+<p class="meta"><b>Específico:</b> Missão em cadeia</p></div>
+<div class="aula"><h3><span class="num">AULA 043</span>Pêndulo → montada → armlock com resistência</h3>
+<p class="meta"><b>Revisão (rodada livre):</b> Quadril → montada → gola com resistência</p>
+<div class="ftc"><div style="--c:var(--blue)"><b>Fundamento</b>Ângulo contra parceiro que acompanha</div><div style="--c:var(--purple)"><b>Técnica</b>Pêndulo com resistência progressiva</div><div style="--c:var(--green)"><b>Conexão</b>Pêndulo → montada → armlock com resistência</div></div>
+<p class="meta"><b>Específico:</b> Missão em cadeia</p></div>
+<div class="aula"><h3><span class="num">AULA 044</span>Armlock ↔ triângulo com resistência</h3>
+<p class="meta"><b>Revisão (rodada livre):</b> Pêndulo → montada → armlock com resistência</p>
+<div class="ftc"><div style="--c:var(--blue)"><b>Fundamento</b>Prender o braço contra parceiro que puxa</div><div style="--c:var(--purple)"><b>Técnica</b>Armlock e triângulo com resistência</div><div style="--c:var(--green)"><b>Conexão</b>Armlock ↔ triângulo com resistência</div></div>
+<p class="meta"><b>Específico:</b> Caça ao braço / Caça ao triângulo</p></div>
+<div class="aula"><h3><span class="num">AULA 045</span>Fluxo livre com placar</h3>
+<p class="meta"><b>Revisão (rodada livre):</b> Armlock ↔ triângulo com resistência</p>
+<div class="ftc"><div style="--c:var(--blue)"><b>Fundamento</b>Revisão da semana</div><div style="--c:var(--purple)"><b>Técnica</b>Revisão com resistência</div><div style="--c:var(--green)"><b>Conexão</b>Fluxo livre com placar</div></div>
+<p class="meta"><b>Específico:</b> Missão em cadeia com placar</p></div>
+</div></details>
+<details class="wk"><summary>Semana 10 · Ler a reação do parceiro <span class="note num">aulas 046–050</span></summary><div class="in"><p class="meta"><b>Técnica em pé da semana:</b> Quebra de pegada e postura em pé contra puxões.</p>
+<div class="aula"><h3><span class="num">AULA 046</span>Tesoura defendida → pêndulo → montada → armlock</h3>
+<p class="meta"><b>Revisão (rodada livre):</b> Fluxo livre com placar</p>
+<div class="ftc"><div style="--c:var(--blue)"><b>Fundamento</b>Sentir o peso do parceiro</div><div style="--c:var(--purple)"><b>Técnica</b>Escolher a raspagem pelo peso</div><div style="--c:var(--green)"><b>Conexão</b>Tesoura defendida → pêndulo → montada → armlock</div></div>
+<p class="meta"><b>Específico:</b> Vira-vira</p></div>
+<div class="aula"><h3><span class="num">AULA 047</span>Quadril → parceiro posta a mão → kimura</h3>
+<p class="meta"><b>Revisão (rodada livre):</b> Tesoura defendida → pêndulo → montada → armlock</p>
+<div class="ftc"><div style="--c:var(--blue)"><b>Fundamento</b>Prender o punho</div><div style="--c:var(--purple)"><b>Técnica</b>Quadril defendido → kimura</div><div style="--c:var(--green)"><b>Conexão</b>Quadril → parceiro posta a mão → kimura</div></div>
+<p class="meta"><b>Específico:</b> Escolha o caminho</p></div>
+<div class="aula"><h3><span class="num">AULA 048</span>Cruzado → armlock → triângulo</h3>
+<p class="meta"><b>Revisão (rodada livre):</b> Quadril → parceiro posta a mão → kimura</p>
+<div class="ftc"><div style="--c:var(--blue)"><b>Fundamento</b>Colar e soltar</div><div style="--c:var(--purple)"><b>Técnica</b>Cruzado defendido → armlock → triângulo</div><div style="--c:var(--green)"><b>Conexão</b>Cruzado → armlock → triângulo</div></div>
+<p class="meta"><b>Específico:</b> Escolha o caminho</p></div>
+<div class="aula"><h3><span class="num">AULA 049</span>Repõe → fecha → senta → quadril → montada</h3>
+<p class="meta"><b>Revisão (rodada livre):</b> Cruzado → armlock → triângulo</p>
+<div class="ftc"><div style="--c:var(--blue)"><b>Fundamento</b>Pés no quadril</div><div style="--c:var(--purple)"><b>Técnica</b>Reposição + raspagem de quadril</div><div style="--c:var(--green)"><b>Conexão</b>Repõe → fecha → senta → quadril → montada</div></div>
+<p class="meta"><b>Específico:</b> Volta pra casa + Vira-vira</p></div>
+<div class="aula"><h3><span class="num">AULA 050</span>Luta de posição: usar a técnica que a reação do parceiro abre</h3>
+<p class="meta"><b>Revisão (rodada livre):</b> Repõe → fecha → senta → quadril → montada</p>
+<div class="ftc"><div style="--c:var(--blue)"><b>Fundamento</b>Revisão da semana</div><div style="--c:var(--purple)"><b>Técnica</b>Revisão: as quatro leituras</div><div style="--c:var(--green)"><b>Conexão</b>Luta de posição: usar a técnica que a reação do parceiro abre</div></div>
+<p class="meta"><b>Específico:</b> Rei da guarda: Escolha o caminho</p></div>
+</div></details>
+<details class="wk"><summary>Semana 11 · Meu fluxo <span class="note num">aulas 051–055</span></summary><div class="in"><p class="meta"><b>Técnica em pé da semana:</b> Puxar para a guarda e repor quando o parceiro tenta passar.</p>
+<div class="aula"><h3><span class="num">AULA 051</span>Meu fluxo 1: fundamento → raspagem → montada</h3>
+<p class="meta"><b>Revisão (rodada livre):</b> Luta de posição: usar a técnica que a reação do parceiro abre</p>
+<div class="ftc"><div style="--c:var(--blue)"><b>Fundamento</b>O fundamento que eu mais uso</div><div style="--c:var(--purple)"><b>Técnica</b>Escolher a raspagem do meu fluxo</div><div style="--c:var(--green)"><b>Conexão</b>Meu fluxo 1: fundamento → raspagem → montada</div></div>
+<p class="meta"><b>Específico:</b> Missão em cadeia (livre)</p></div>
+<div class="aula"><h3><span class="num">AULA 052</span>Meu fluxo 2: fundamento → finalização → plano B</h3>
+<p class="meta"><b>Revisão (rodada livre):</b> Meu fluxo 1: fundamento → raspagem → montada</p>
+<div class="ftc"><div style="--c:var(--blue)"><b>Fundamento</b>O controle de braço que eu mais uso</div><div style="--c:var(--purple)"><b>Técnica</b>Escolher a finalização do meu fluxo</div><div style="--c:var(--green)"><b>Conexão</b>Meu fluxo 2: fundamento → finalização → plano B</div></div>
+<p class="meta"><b>Específico:</b> Missão em cadeia (livre)</p></div>
+<div class="aula"><h3><span class="num">AULA 053</span>Por cima: sobreviver 30 s → abrir a guarda</h3>
+<p class="meta"><b>Revisão (rodada livre):</b> Meu fluxo 2: fundamento → finalização → plano B</p>
+<div class="ftc"><div style="--c:var(--blue)"><b>Fundamento</b>Por cima: sobreviver na guarda</div><div style="--c:var(--purple)"><b>Técnica</b>Defesas: armlock, cruzado, triângulo e raspagem</div><div style="--c:var(--green)"><b>Conexão</b>Por cima: sobreviver 30 s → abrir a guarda</div></div>
+<p class="meta"><b>Específico:</b> Sobrevive</p></div>
+<div class="aula"><h3><span class="num">AULA 054</span>Fluxo 1 + fluxo 2 encadeados</h3>
+<p class="meta"><b>Revisão (rodada livre):</b> Por cima: sobreviver 30 s → abrir a guarda</p>
+<div class="ftc"><div style="--c:var(--blue)"><b>Fundamento</b>Meu fluxo completo</div><div style="--c:var(--purple)"><b>Técnica</b>Ajuste fino do fluxo de cada aluno</div><div style="--c:var(--green)"><b>Conexão</b>Fluxo 1 + fluxo 2 encadeados</div></div>
+<p class="meta"><b>Específico:</b> Missão em cadeia com placar</p></div>
+<div class="aula"><h3><span class="num">AULA 055</span>Luta de posição usando o próprio fluxo</h3>
+<p class="meta"><b>Revisão (rodada livre):</b> Fluxo 1 + fluxo 2 encadeados</p>
+<div class="ftc"><div style="--c:var(--blue)"><b>Fundamento</b>Revisão da semana</div><div style="--c:var(--purple)"><b>Técnica</b>Revisão dos fluxos de cada aluno</div><div style="--c:var(--green)"><b>Conexão</b>Luta de posição usando o próprio fluxo</div></div>
+<p class="meta"><b>Específico:</b> Rei da guarda com placar</p></div>
+</div></details>
+<details class="wk"><summary>Semana 12 · Revisão e avaliação <span class="note num">aulas 056–060</span></summary><div class="in"><p class="meta"><b>Técnica em pé da semana:</b> Revisão: postura, pegadas, quebra de pegada, puxar para a guarda, queda para trás.</p>
+<div class="aula"><h3><span class="num">AULA 056</span>Guarda → tesoura → montada → armlock</h3>
+<p class="meta"><b>Revisão (rodada livre):</b> Luta de posição usando o próprio fluxo</p>
+<div class="ftc"><div style="--c:var(--blue)"><b>Fundamento</b>Circuito de fundamentos</div><div style="--c:var(--purple)"><b>Técnica</b>Revisão: raspagens</div><div style="--c:var(--green)"><b>Conexão</b>Guarda → tesoura → montada → armlock</div></div>
+<p class="meta"><b>Específico:</b> Quebra a postura</p></div>
+<div class="aula"><h3><span class="num">AULA 057</span>Cruzado → armlock → triângulo</h3>
+<p class="meta"><b>Revisão (rodada livre):</b> Guarda → tesoura → montada → armlock</p>
+<div class="ftc"><div style="--c:var(--blue)"><b>Fundamento</b>Circuito de controle de braço</div><div style="--c:var(--purple)"><b>Técnica</b>Revisão: finalizações</div><div style="--c:var(--green)"><b>Conexão</b>Cruzado → armlock → triângulo</div></div>
+<p class="meta"><b>Específico:</b> Escolha o caminho</p></div>
+<div class="aula"><h3><span class="num">AULA 058</span>Repõe → fecha → quadril → montada → gola</h3>
+<p class="meta"><b>Revisão (rodada livre):</b> Cruzado → armlock → triângulo</p>
+<div class="ftc"><div style="--c:var(--blue)"><b>Fundamento</b>Circuito de reposição</div><div style="--c:var(--purple)"><b>Técnica</b>Revisão: reposições</div><div style="--c:var(--green)"><b>Conexão</b>Repõe → fecha → quadril → montada → gola</div></div>
+<p class="meta"><b>Específico:</b> Volta pra casa + Vira-vira</p></div>
+<div class="aula"><h3><span class="num">AULA 059</span>Fluxo livre em luta</h3>
+<p class="meta"><b>Revisão (rodada livre):</b> Repõe → fecha → quadril → montada → gola</p>
+<div class="ftc"><div style="--c:var(--blue)"><b>Fundamento</b>Todos os fundamentos</div><div style="--c:var(--purple)"><b>Técnica</b>Torneio interno da guarda</div><div style="--c:var(--green)"><b>Conexão</b>Fluxo livre em luta</div></div>
+<p class="meta"><b>Específico:</b> Rei da guarda com placar</p></div>
+<div class="aula"><h3><span class="num">AULA 060</span>Cada aluno mostra o fluxo do módulo e o próprio fluxo</h3>
+<p class="meta"><b>Revisão (rodada livre):</b> Fluxo livre em luta</p>
+<div class="ftc"><div style="--c:var(--blue)"><b>Fundamento</b>Avaliação do módulo</div><div style="--c:var(--purple)"><b>Técnica</b>Checklist final</div><div style="--c:var(--green)"><b>Conexão</b>Cada aluno mostra o fluxo do módulo e o próprio fluxo</div></div>
+<p class="meta"><b>Específico:</b> Missão em cadeia (avaliação)</p></div>
+</div></details>
+<h2>Os jogos do específico</h2>
+<details class="wk"><summary>Regras dos 22 jogos</summary><div class="in"><table><thead><tr><th>Jogo</th><th>Como começa</th><th>Quem ganha</th></tr></thead><tbody>
+<tr><td>Fecha a porta</td><td>Um começa com a guarda fechada; o de cima tenta abrir de joelhos.</td><td>Quem está por baixo ganha se mantiver a guarda fechada 30 s, sem espremer as costelas. Quem está por cima ganha se abrir.</td></tr>
+<tr><td>Quebra a postura</td><td>Igual à Metodologia Kids 2027: um na guarda fechada, o outro com postura.</td><td>Por baixo ganha ao quebrar a postura e segurar 3 s. Por cima ganha ao manter a postura 30 s.</td></tr>
+<tr><td>Cola no peito</td><td>Começa com a postura já quebrada e o abraço na cabeça e no braço.</td><td>Por baixo ganha se segurar 20 s. Por cima ganha se recuperar a postura.</td></tr>
+<tr><td>Guerra de pegadas</td><td>Começa na guarda fechada, sem pegadas.</td><td>Ganha quem fizer duas pegadas e segurar 5 s primeiro.</td></tr>
+<tr><td>Caça ao ângulo</td><td>Começa na guarda fechada, de frente.</td><td>Por baixo ganha ao fugir o quadril e fechar a guarda de lado (ângulo) por 3 s. Por cima ganha ao manter o parceiro de frente 30 s.</td></tr>
+<tr><td>Levanta a cabeça</td><td>Começa com a postura quebrada.</td><td>Por cima ganha ao recuperar a postura em até 20 s; por baixo ganha se segurar.</td></tr>
+<tr><td>Prende o braço</td><td>Começa na guarda fechada.</td><td>Por baixo ganha ao prender um braço no peito por 5 s; por cima ganha ao manter os dois braços livres por 30 s.</td></tr>
+<tr><td>Senta e encosta</td><td>Começa na guarda fechada.</td><td>Por baixo ganha ao sentar com apoio da mão e tocar o ombro do parceiro; por cima ganha ao manter o parceiro deitado 30 s.</td></tr>
+<tr><td>Abre a porta</td><td>Igual ao Fecha a porta, com foco em quem está por cima.</td><td>Por cima ganha ao abrir a guarda com segurança; por baixo ganha se fechar de novo ou mantiver 30 s.</td></tr>
+<tr><td>Rei da montada</td><td>Igual à Metodologia Kids 2027, com 20 s.</td><td>Montado ganha ao ficar 20 s; quem está embaixo ganha ao sair e vira o novo rei.</td></tr>
+<tr><td>Escada da guarda</td><td>Começa na guarda fechada.</td><td>Cada controle vale um degrau: quebrar a postura, colar, ângulo, prender o braço. Ganha quem subir mais degraus em 1 min.</td></tr>
+<tr><td>Vira-vira</td><td>Começa na guarda fechada. A raspagem permitida muda conforme a aula.</td><td>Por baixo ganha ao raspar e estabilizar 3 s por cima. Por cima ganha ao manter a postura 30 s ou ficar em pé.</td></tr>
+<tr><td>Senta e vira</td><td>Começa com o de cima de postura alta.</td><td>Por baixo ganha com a raspagem de quadril; por cima ganha ao manter a posição 30 s.</td></tr>
+<tr><td>Volta pra casa</td><td>Começa com a guarda aberta (de cima de joelhos ou em pé, conforme a aula).</td><td>Por baixo ganha ao fechar a guarda de novo; por cima ganha ao passar para o lado e segurar 3 s.</td></tr>
+<tr><td>Não deixa passar</td><td>Igual à Metodologia Kids 2027 (módulo de guarda aberta), começando com a guarda recém-aberta.</td><td>Quem passa e segura 3 s ganha; quem repõe a guarda ou raspa também ganha.</td></tr>
+<tr><td>Caça ao braço</td><td>Começa na guarda fechada.</td><td>Por baixo ganha ao encaixar a finalização da aula; finaliza devagar e o parceiro bate. Por cima ganha ao sobreviver 30 s ou ficar em pé.</td></tr>
+<tr><td>Caça à gola</td><td>Igual ao Caça ao braço, com o estrangulamento cruzado.</td><td>Por baixo ganha ao montar as duas pegadas e o parceiro bater. Por cima ganha ao manter a postura 30 s.</td></tr>
+<tr><td>Caça ao triângulo</td><td>Igual ao Caça ao braço, com o triângulo.</td><td>Por baixo ganha ao fechar o triângulo com ângulo, sem puxar a cabeça. Por cima ganha ao tirar o braço ou ficar em pé.</td></tr>
+<tr><td>Sobrevive</td><td>Por baixo ataca com qualquer finalização da guarda que a turma já aprendeu.</td><td>Por cima ganha se sobreviver 30 s; por baixo ganha se finalizar.</td></tr>
+<tr><td>Escolha o caminho</td><td>Começa na guarda fechada, valendo tudo que a turma já aprendeu.</td><td>Por baixo ganha ao raspar e estabilizar 3 s ou ao finalizar. Por cima ganha ao manter a postura 30 s ou abrir a guarda.</td></tr>
+<tr><td>Missão em cadeia</td><td>Começa na guarda fechada; cada dupla recebe a sequência da aula.</td><td>Placar: raspagem vale 1, estabilizar a montada 3 s vale 2, finalização vale 3. Ganha quem fizer mais pontos em 1 min.</td></tr>
+<tr><td>Rei da guarda</td><td>Formato de rodízio, para qualquer jogo acima.</td><td>Quem ganha fica no tatame e enfrenta o próximo da fila; quem perde vai para o fim da fila.</td></tr>
+</tbody></table></div></details>
+<h2>Idade e segurança</h2>
+<table><thead><tr><th>Idade</th><th>Como treina</th></tr></thead><tbody>
+<tr><td>10 a 12 anos</td><td>Fluxo e revisão sem resistência; drills até 50%. Nas finalizações, chega à posição e o parceiro bate antes de qualquer pressão.</td></tr>
+<tr><td>13 a 15 anos</td><td>Resistência progressiva até 70% a partir da semana 9. Finalização lenta, com tapinha.</td></tr>
+</tbody></table>
+<div class="key"><b>Proibido para menores de 16 anos (IBJJF):</b> espremer costelas ou rins com a guarda fechada, puxar a cabeça no triângulo, guilhotina frontal, chave de pulso e estrangulamento com as mangas (ezequiel).</div>
+<h2>Suposições</h2><ul class="steps">
+<li>A rodada de revisão ocupa 5 dos 10 minutos da preparação, no lugar do jogo motor. Se o jogo motor for indispensável, a revisão pode sair dos 20 minutos de chão.</li>
+<li>Os 20 minutos de chão ficam 6 de fundamento, 7 de técnica e 7 de conexão. O tempo exato pode variar conforme a aula.</li>
+<li>Os temas das semanas seguem o plano do Google Doc do módulo, mas reorganizados para ter os três pilares em toda aula.</li>
+<li>Não encontrei material público da Oriente; as referências externas são da Gracie Barra, de uma unidade Alliance, da Atos e de estudos sobre o ensino por jogos.</li>
+</ul></section>
+<section><div class="sh" style="--c:var(--purple)"><i><svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/></svg></i>Termos</div><dl>
+<dt>Aula em fluxo</dt><dd>Aula em que fundamento, técnica e conexão são ensinados juntos e terminam num fluxo completo. <span class="avoid">Evite: “aula de sequência”.</span></dd>
+<dt>Fluxo</dt><dd>Repetição contínua de uma conexão em dupla: ao terminar, volta ao começo e troca de papel. <span class="avoid">Evite: “flow” solto, sem regra de troca.</span></dd>
+<dt>Rodada livre de revisão</dt><dd>Os 5 minutos do começo da aula em que a dupla repete o fluxo da aula anterior, sem resistência.</dd>
+<dt>Revisão em espiral</dt><dd>O mesmo conteúdo volta muitas vezes ao longo do módulo, cada vez com uma camada a mais.</dd>
+<dt>Fundamento</dt><dd>Controle e estabilização de uma posição.</dd>
+<dt>Técnica</dt><dd>Raspagem, reposição ou finalização.</dd>
+<dt>Conexão</dt><dd>Fundamento + técnica numa sequência só.</dd>
+<dt>Drill</dt><dd>Repetição de uma técnica com parceiro que colabora.</dd>
+<dt>Dinâmica</dt><dd>Atividade em dupla ou em grupo que treina o conteúdo em forma de jogo ou de rodízio.</dd>
+</dl></section>
+<section><div class="sh" style="--c:var(--teal)"><i><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3M12 17h.01"/></svg></i>Confira</div>
+<div class="q"><p>Aula 018. Qual fluxo a dupla repete na rodada livre do começo?</p><button data-r="0">O fluxo da aula 018.</button><button data-r="1">O fluxo da aula 017: tesoura → montada → gola.</button><button data-r="0">Qualquer fluxo das semanas anteriores.</button><div class="why">A rodada livre sempre repete o fluxo da aula anterior. A aula 017 terminou com tesoura → montada → gola.</div></div>
+<div class="q"><p>O Pedro, com 11 anos, chega na aula 005 e trava no meio do fluxo completo. O que o professor faz?</p><button data-r="0">Tira o fluxo e volta só para o fundamento.</button><button data-r="1">Encurta o fluxo para duas peças (tesoura → montada) e volta a juntar o resto aos poucos.</button><button data-r="0">Coloca mais resistência para ele aprender.</button><div class="why">A conexão cresce em camadas. Cortar o fluxo pela metade mantém o aluno dentro dos três pilares sem travar a aula.</div></div>
+<div class="q"><p>Por que a rodada livre de revisão é sem resistência?</p><button data-r="1">Porque é a parte da aula em que o aluno lembra o movimento; a resistência fica para o específico.</button><button data-r="0">Porque o professor ainda está chegando.</button><button data-r="0">Porque crianças não podem treinar com resistência.</button><div class="why">A revisão serve para lembrar o caminho inteiro. O teste contra resistência vem no específico, no fim da aula.</div></div>
+<div class="q"><p>Na aula 033, o armlock é defendido e o aluno fecha o triângulo puxando a cabeça. Pode?</p><button data-r="0">Pode, a partir de 13 anos.</button><button data-r="1">Não. Puxar a cabeça no triângulo é proibido para menores de 16 anos.</button><button data-r="0">Pode, se for devagar.</button><div class="why">Para 4 a 15 anos a IBJJF proíbe o triângulo puxando a cabeça. A finalização é só com pernas e quadril.</div></div>
+</section>
+<section><div class="sh" style="--c:var(--sand)"><i><svg viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg></i>Fontes</div><ul class="src">
+<li><a href="https://graciebarra.com/2016/05/gb-kids-part-2">Gracie Barra Kids, parte 2</a>. Aula kids com aquecimento, drills, duas técnicas por aula, luta e mensagem da semana; turmas por idade (10 a 12, adolescentes). <span class="next">Próxima leitura</span></li>
+<li><a href="https://alliance-small-kids-class.pages.dev/">Alliance BJJ Paoli: proposta de aula kids (4 a 8 anos)</a>. Uma posição de defesa e uma de ataque por aula, jogos de posição e luta de posição. É uma proposta de uma unidade, não um material oficial da Alliance.</li>
+<li><a href="https://live.atosbjjondemand.com/kid-s-techniques/videos/sweep-pass-drill-mount-escape-kid-s-class">Atos: drill kids de raspagem, passagem e saída de montada</a>. Exemplo de drill em fluxo numa aula kids.</li>
+<li><a href="https://repositorio.ufmg.br/bitstream/1843/34092/1/O%20ENSINO%20DO%20JIU%20JITSU%20A%20PARTIR%20DE%20JOGOS%20DE%20LUTA-OPOSI%c3%87%c3%83O.pdf">Luz, P. H. S. (2020). O ensino do jiu-jitsu a partir de jogos de luta/oposição</a>. ProEF/UFMG.</li>
+<li><a href="https://docs.google.com/document/d/14hDQUhl6LTqN9rJzYMiat3vXqjNkY4IPd8kagLJumRM/edit">Módulo 1 · Guarda fechada (Google Doc)</a> e <a href="https://docs.google.com/document/d/18yrCNaNTNijR6qF8z6s6-0Tx8x44LKvvnSqnLzchXhw/edit">Metodologia Kids 2027</a>, CT Tiago Medeiros.</li>
+<li><a href="https://pbjjf.smoothcomp.com/en/event/13892/page/33277/technical-fouls-illegal-moves">Golpes proibidos por faixa etária (IBJJF, via PBJJF)</a>.</li>
+</ul></section>
+</main><script>
+{
+  for (const q of document.querySelectorAll('.q')) {
+    q.addEventListener('click', e => {
+      const b = e.target.closest('button'); if (!b) return;
+      for (const x of q.querySelectorAll('button')) x.classList.remove('ok','bad');
+      b.classList.add(b.dataset.r === '1' ? 'ok' : 'bad');
+      q.classList.add('done');
+    });
+  }
+}
+</script>
+</body>
+</html>

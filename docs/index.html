@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CT Tiago Medeiros · Metodologia</title>
+
+<meta name="color-scheme" content="light">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Oxanium:wght@600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+:root{color-scheme:light;--bg:#FFFFFF;--sub:#F5F7F9;--strong:#1B2632;--ink:#263444;--muted:#4A5D72;--subtle:#677A8E;--line:#E3E8ED;--line2:#CBD3DB;
+--sandbg:#FCFAF7;--sandbd:#E6D5C1;--sandtx:#5B4630;--term:#5A4BD1;--termbg:#ECEAFB;--ok:#2F8A5B;--okbg:#E3F3EA;--bad:#B83A31;--badbg:#FBE6E3;--focus:#3767A8;
+--blue:#3767A8;--amber:#B87A12;--purple:#5A4BD1;--green:#2F8A5B;--teal:#0E7C86;--sand:#8A6A3F;--back:#C9A96E}
+*{box-sizing:border-box;min-width:0}
+html{background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Onest,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+main{max-width:760px;margin:0 auto;padding:40px 16px 80px}
+h1,h2,h3{color:var(--strong);letter-spacing:-0.03em;text-wrap:balance;line-height:1.2}
+h1{font-size:clamp(24px,3.4vw,30px);font-weight:700;margin:0 0 8px}
+h2{font-size:20px;font-weight:600;margin:6px 0 12px}
+.promise{color:var(--muted);margin:0 0 24px;font-size:17px}
+section{margin-top:44px}
+.sh{display:flex;align-items:center;gap:10px;font:600 12px/1 Oxanium,system-ui,sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--c)}
+.sh i{width:26px;height:26px;border-radius:4px;display:grid;place-items:center;background:color-mix(in srgb,var(--c) 12%,transparent)}
+.sh svg{width:16px;height:16px;stroke:var(--c);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.fig{border:1px solid var(--line);border-radius:4px;padding:12px;margin:16px 0;background:var(--bg)}
+.fig svg{display:block;width:100%;height:auto}
+.mono,.num{font-family:"JetBrains Mono",ui-monospace,monospace;font-variant-numeric:tabular-nums}
+.key{background:var(--sandbg);border:1px solid var(--sandbd);border-radius:4px;padding:14px 16px;margin:20px 0;color:var(--sandtx)}
+.key b{font-weight:600}
+.note{color:var(--subtle);font-size:14px}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:12px 0}
+th,td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--line)}
+th{font-weight:500;color:var(--muted);font-size:13px;border-bottom:1px solid var(--line2)}
+td:first-child{color:var(--strong);font-weight:500;white-space:nowrap}
+ol.steps,ul.steps{padding-left:20px}
+ol.steps li,ul.steps li{margin:6px 0}
+dl{margin:0}
+dt{color:var(--term);font-weight:600;margin-top:14px}
+dd{margin:2px 0 0}
+dd .avoid{color:var(--subtle);font-size:14px}
+.q{border:1px solid var(--line);border-radius:4px;padding:14px;margin:14px 0}
+.q p{margin:0 0 10px;color:var(--strong);font-weight:500}
+.q button{display:block;width:100%;text-align:left;font:inherit;font-size:15px;color:var(--ink);background:var(--bg);border:1px solid var(--line2);border-radius:4px;padding:10px 12px;margin:6px 0;cursor:pointer;min-height:44px}
+.q button:hover{background:var(--sub)}
+.q button:focus-visible,a:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+.q button.ok{background:var(--okbg);border-color:var(--ok);color:var(--ok)}
+.q button.bad{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+.q .why{display:none;margin-top:8px;font-size:15px;color:var(--muted)}
+.q.done .why{display:block}
+a{color:var(--blue)}
+.src li{margin:8px 0}
+.next{display:inline-block;font-size:12px;font-weight:500;color:var(--sandtx);background:var(--sandbg);border:1px solid var(--sandbd);border-radius:4px;padding:1px 6px;margin-left:6px}
+@media(max-width:600px){td:first-child{white-space:normal}table{font-size:14px}}
+@media print{.q .why{display:block}.q button{break-inside:avoid}section{break-inside:avoid-page}}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;margin:12px 0}
+.card{display:block;border:1px solid var(--line);border-radius:4px;padding:14px;text-decoration:none;color:var(--ink);background:var(--bg)}
+.card:hover{background:var(--sub)}
+.card b{display:block;color:var(--strong);margin-bottom:4px}
+.card span{font-size:14px;color:var(--muted)}
+.card.off{opacity:.55;pointer-events:none}
+.tag{display:inline-block;font-size:11px;font-weight:600;border-radius:4px;padding:1px 6px;margin-left:6px;color:#fff;background:var(--c)}
+</style>
+</head>
+
+</head><body><main>
+<h1>CT Tiago Medeiros · Metodologia Kids</h1>
+<p class="promise">Tudo do planejamento kids num lugar só: metodologia, estrutura da aula, módulos e cronogramas.</p>
+<section><div class="sh" style="--c:var(--blue)">Comece aqui</div>
+<div class="cards">
+<a class="card" href="https://docs.google.com/document/d/18yrCNaNTNijR6qF8z6s6-0Tx8x44LKvvnSqnLzchXhw/edit"><b>Metodologia Kids 2027</b><span>Google Doc. Os 12 módulos do ano, grupos de faixa e calendário.</span></a>
+<a class="card" href="aulas/estrutura-aula-kids/"><b>Estrutura da aula kids</b><span>Lição. Os cinco blocos da aula de 60 minutos e por que eles existem.</span></a>
+</div></section>
+<section><div class="sh" style="--c:var(--green)">Módulo 1 · Guarda fechada <span class="tag" style="--c:var(--green)">pronto</span></div>
+<p>Turma de 10 a 15 anos, 60 aulas em 12 semanas, nos três pilares: fundamento, técnica e conexão.</p>
+<div class="cards">
+<a class="card" href="modulos/guarda-fechada/cronograma/"><b>Cronograma dia a dia</b><span>Lição. AULA 001 a 060, cada uma com fundamento, técnica, conexão em fluxo e revisão.</span></a>
+<a class="card" href="modulos/guarda-fechada/plano/"><b>Os três pilares do módulo</b><span>Lição. Por que fundamento, técnica e conexão, e o plano por pilar.</span></a>
+<a class="card" href="https://docs.google.com/document/d/14hDQUhl6LTqN9rJzYMiat3vXqjNkY4IPd8kagLJumRM/edit"><b>Plano do módulo</b><span>Google Doc. Aula a aula, jogos do específico, avaliação e suposições.</span></a>
+</div></section>
+<section><div class="sh" style="--c:var(--purple)">Próximos módulos</div>
+<table><thead><tr><th>Módulo</th><th>Situação</th></tr></thead><tbody>
+<tr><td>1. Guarda fechada</td><td><a href="modulos/guarda-fechada/cronograma/">pronto</a></td></tr>
+<tr><td>2. 100 quilos</td><td>a fazer</td></tr>
+<tr><td>3. Montada</td><td>a fazer</td></tr>
+<tr><td>4. Costas</td><td>a fazer</td></tr>
+<tr><td>5. Quedas e base em pé</td><td>a fazer</td></tr>
+<tr><td>6. Joelho na barriga</td><td>a fazer</td></tr>
+<tr><td>7. Meia-guarda</td><td>a fazer</td></tr>
+<tr><td>8. Guarda aberta</td><td>a fazer</td></tr>
+<tr><td>9. Tartaruga (4 apoios)</td><td>a fazer</td></tr>
+<tr><td>10. Passagem de guarda</td><td>a fazer</td></tr>
+<tr><td>11. Defesas e saídas</td><td>a fazer</td></tr>
+<tr><td>12. Revisão e preparação do exame</td><td>a fazer</td></tr>
+</tbody></table></section>
+<section><div class="sh" style="--c:var(--sand)">Ferramentas</div>
+<p>As lições são feitas com a skill <b>lesson</b>, que está em <a href="https://github.com/igorodriguesaraujo/ct-tiago-medeiro/tree/main/skills/lesson">skills/lesson</a> no repositório, com o guia de estilo.</p></section>
+</main></body></html>
