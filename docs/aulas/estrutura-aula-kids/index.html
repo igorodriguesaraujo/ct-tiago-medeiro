@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Estrutura da aula kids</title>
-<meta name="claude:search" content="Lição de uma página sobre como dividir uma aula infantil de jiu-jitsu de 60 minutos em blocos fixos: preparação, técnica em pé, técnica no chão (fundamento, técnica e conexão), específico e fechamento. Mostra uma aula sem estrutura, o que dá errado nela e como cada bloco resolve uma parte do problema, com diagramas de linha do tempo, glossário e perguntas de fixação.">
+<title>Estrutura de Aula - CT Tiago Medeiro</title>
+<meta name="claude:search" content="Lição de uma página sobre como dividir uma aula infantil de jiu-jitsu de 60 minutos em blocos fixos: preparação, técnica em pé, técnica no chão (fundamento, técnica e conexão), específico e fechamento. Mostra uma aula sem estrutura, o que dá errado nela e como cada bloco resolve uma parte do problema, com diagramas de linha do tempo e glossário.">
 <meta name="color-scheme" content="light">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Oxanium:wght@600&family=JetBrains+Mono:wght@400;500&display=swap">
@@ -29,6 +29,7 @@ section{margin-top:44px}
 .mono,.num{font-family:"JetBrains Mono",ui-monospace,monospace;font-variant-numeric:tabular-nums}
 .key{background:var(--sandbg);border:1px solid var(--sandbd);border-radius:4px;padding:14px 16px;margin:20px 0;color:var(--sandtx)}
 .key b{font-weight:600}
+.mod{background:var(--sub);border:1px solid var(--line);border-radius:4px;padding:14px 16px;margin:20px 0}.mod b{font-weight:600;color:var(--strong)}
 .note{color:var(--subtle);font-size:14px}
 table{width:100%;border-collapse:collapse;font-size:15px;margin:12px 0}
 th,td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--line)}
@@ -60,32 +61,27 @@ a{color:var(--blue)}
 <main>
 <p class="note"><a href="../../">← CT Tiago Medeiros · início</a></p>
 
-<h1>Estrutura da aula kids: preparação, técnica em pé, técnica no chão e específico</h1>
+<h1>Estrutura de Aula - CT Tiago Medeiro</h1>
 <p class="promise">Por que toda aula infantil do CT tem os mesmos cinco blocos, na mesma ordem e com o mesmo tempo, e o que cada bloco evita que dê errado.</p>
 
 <!-- MAP -->
-<div class="fig" role="img" aria-label="Mapa: o ano tem 12 módulos, cada módulo tem semanas, cada semana tem aulas de 60 minutos divididas em 5 blocos, e o ano termina na graduação.">
-<svg viewBox="0 0 720 200" xmlns="http://www.w3.org/2000/svg" font-family="Onest, system-ui, sans-serif">
+<div class="fig" role="img" aria-label="Fluxo da aula: preparação, técnica em pé, técnica de chão (fundamento, técnica, conexão), específico e fechamento.">
+<svg viewBox="0 0 720 150" xmlns="http://www.w3.org/2000/svg" font-family="Onest, system-ui, sans-serif">
   <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#677A8E"/></marker></defs>
-  <g font-size="13" fill="#263444" text-anchor="middle">
-    <rect x="4" y="60" width="104" height="56" rx="4" fill="#F5F7F9" stroke="#CBD3DB"/>
-    <text x="56" y="84" font-weight="600" fill="#1B2632">Ano 2027</text><text x="56" y="102" fill="#4A5D72" font-size="12">12 módulos</text>
-    <rect x="132" y="60" width="104" height="56" rx="4" fill="#F5F7F9" stroke="#CBD3DB"/>
-    <text x="184" y="84" font-weight="600" fill="#1B2632">Módulo</text><text x="184" y="102" fill="#4A5D72" font-size="12">1 posição · 4 sem.</text>
-    <rect x="260" y="60" width="104" height="56" rx="4" fill="#F5F7F9" stroke="#CBD3DB"/>
-    <text x="312" y="84" font-weight="600" fill="#1B2632">Semana</text><text x="312" y="102" fill="#4A5D72" font-size="12">5 aulas em fluxo</text>
-    <rect x="388" y="16" width="200" height="168" rx="4" fill="#FCFAF7" stroke="#C9A96E" stroke-width="1.5"/>
-    <text x="488" y="40" font-weight="600" fill="#5B4630">Aula de 60 min</text>
-    <rect x="404" y="52" width="168" height="22" rx="4" fill="#fff" stroke="#E6D5C1"/><text x="488" y="67" font-size="12">Preparação</text>
-    <rect x="404" y="78" width="168" height="22" rx="4" fill="#fff" stroke="#E6D5C1"/><text x="488" y="93" font-size="12">Técnica em pé</text>
-    <rect x="404" y="104" width="168" height="22" rx="4" fill="#fff" stroke="#E6D5C1"/><text x="488" y="119" font-size="12">Chão: fund. · téc. · conexão</text>
-    <rect x="404" y="130" width="168" height="22" rx="4" fill="#fff" stroke="#E6D5C1"/><text x="488" y="145" font-size="12">Específico</text>
-    <rect x="404" y="156" width="168" height="22" rx="4" fill="#fff" stroke="#E6D5C1"/><text x="488" y="171" font-size="12">Fechamento</text>
-    <rect x="612" y="60" width="104" height="56" rx="4" fill="#F5F7F9" stroke="#CBD3DB"/>
-    <text x="664" y="84" font-weight="600" fill="#1B2632">Graduação</text><text x="664" y="102" fill="#4A5D72" font-size="12">grau · exame</text>
+  <g font-size="13" font-weight="600" fill="#1B2632" text-anchor="middle">
+    <rect x="1" y="45" width="108" height="60" rx="4" fill="#E9EFF7" stroke="#3767A8"/><text x="55" y="80">Preparação</text>
+    <rect x="125" y="45" width="108" height="60" rx="4" fill="#F7EFE0" stroke="#B87A12"/><text x="179" y="80">Técnica em pé</text>
+    <rect x="249" y="5" width="222" height="140" rx="4" fill="#EEECFB" stroke="#5A4BD1"/><text x="360" y="29">Técnica de chão</text>
+    <g font-size="12" font-weight="400" fill="#263444">
+      <rect x="263" y="41" width="194" height="26" rx="4" fill="#fff" stroke="#CBD3DB"/><text x="360" y="58">Fundamento</text>
+      <rect x="263" y="73" width="194" height="26" rx="4" fill="#fff" stroke="#CBD3DB"/><text x="360" y="90">Técnica</text>
+      <rect x="263" y="105" width="194" height="26" rx="4" fill="#fff" stroke="#CBD3DB"/><text x="360" y="122">Conexão</text>
+    </g>
+    <rect x="487" y="45" width="108" height="60" rx="4" fill="#E3F3EA" stroke="#2F8A5B"/><text x="541" y="80">Específico</text>
+    <rect x="611" y="45" width="108" height="60" rx="4" fill="#F5F7F9" stroke="#CBD3DB"/><text x="665" y="80">Fechamento</text>
   </g>
   <g stroke="#677A8E" stroke-width="1.5" marker-end="url(#a)">
-    <line x1="110" y1="88" x2="129" y2="88"/><line x1="238" y1="88" x2="257" y2="88"/><line x1="366" y1="88" x2="385" y2="88"/><line x1="590" y1="88" x2="609" y2="88"/>
+    <line x1="111" y1="75" x2="122" y2="75"/><line x1="235" y1="75" x2="246" y2="75"/><line x1="473" y1="75" x2="484" y2="75"/><line x1="597" y1="75" x2="608" y2="75"/>
   </g>
 </svg>
 </div>
@@ -93,16 +89,17 @@ a{color:var(--blue)}
 <!-- 1 SCENARIO -->
 <section>
 <div class="sh" style="--c:var(--blue)"><i><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="3"/><path d="M5 21v-2a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v2"/></svg></i>O cenário</div>
-<h2>Uma terça-feira do módulo 2, com uma turma só</h2>
-<p>É uma terça-feira do módulo de <b>100 quilos</b>. A turma kids é uma só, de 10 a 15 anos, e o plano é por idade, não por faixa. Hoje estão no tatame, entre outros, o <b>Pedro</b> (11 anos) e a <b>Júlia</b> (14 anos, a mais pesada da turma). O professor tem <span class="num">60</span> minutos.</p>
-<p>O plano do dia tem os três pilares: o <b>fundamento</b> (100 quilos: abraçar a cabeça, peito a peito, joelho voltado para o quadril), a <b>técnica</b> (subir dos 100 quilos para a montada) e a <b>conexão</b> (100 quilos → montada → armlock). Ontem a turma treinou o fluxo guarda fechada → tesoura → montada.</p>
+<h2>Uma aula comum, com uma turma só</h2>
+<p>A turma kids treina junta. No tatame estão, entre outros, o <b>Pedro</b> (11 anos) e a <b>Júlia</b> (14 anos, a mais pesada da turma). O professor tem <span class="num">60</span> minutos e uma posição para ensinar.</p>
+<p>O plano do dia tem os três pilares da técnica de chão: o <b>fundamento</b> (controlar e estabilizar a posição), a <b>técnica</b> (uma raspagem, reposição, passagem ou finalização que sai dela) e a <b>conexão</b> (os dois juntos, em fluxo contínuo).</p>
+<div class="mod"><b>De onde vem a posição do dia: os módulos.</b> O ano é dividido em 12 módulos de 4 semanas, e cada módulo tem uma posição como tema. Por exemplo, o módulo de <b>100 quilos</b> dura 4 semanas: toda a turma treina 100 quilos nesse período, cada um no seu nível, e depois o tema muda para a montada. Assim a turma continua junta e o conteúdo avança sem ficar meses no mesmo assunto.</div>
 <p class="note">Pedro e Júlia são alunos de exemplo.</p>
 </section>
 
 <!-- 2 WHAT BREAKS -->
 <section>
 <div class="sh" style="--c:var(--bad)"><i><svg viewBox="0 0 24 24"><path d="M12 9v4M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg></i>O que dá errado</div>
-<h2>A mesma terça, sem estrutura</h2>
+<h2>A mesma aula, sem estrutura</h2>
 <p>Imagine que o professor não segue blocos e conduz a aula “de cabeça”:</p>
 <div class="fig" role="img" aria-label="Linha do tempo de uma aula sem estrutura: 5 minutos de chegada, 30 minutos de demonstração da técnica, 25 minutos de luta livre.">
 <svg viewBox="0 0 720 120" xmlns="http://www.w3.org/2000/svg" font-family="Onest, system-ui, sans-serif" font-size="12">
@@ -174,7 +171,7 @@ a{color:var(--blue)}
 <!-- 5 HOW -->
 <section>
 <div class="sh" style="--c:var(--green)"><i><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></i>Como resolve</div>
-<h2>A mesma terça, com os cinco blocos</h2>
+<h2>A mesma aula, com os cinco blocos</h2>
 <div class="fig" role="img" aria-label="Linha do tempo da aula estruturada: preparação 10 minutos, técnica em pé 10, técnica no chão 20, específico 15, fechamento 5.">
 <svg viewBox="0 0 720 100" xmlns="http://www.w3.org/2000/svg" font-family="Onest, system-ui, sans-serif" font-size="12">
   <rect x="0" y="16" width="118" height="44" rx="4" fill="#E9EFF7" stroke="#3767A8"/><text x="59" y="36" text-anchor="middle" fill="#1B2632" font-weight="600">Preparação</text><text x="59" y="52" text-anchor="middle" fill="#4A5D72">10 min</text>
@@ -188,7 +185,7 @@ a{color:var(--blue)}
 </svg>
 </div>
 <table>
-<thead><tr><th>Bloco</th><th>Na terça do módulo de 100 quilos</th><th>Que buraco fecha</th></tr></thead>
+<thead><tr><th>Bloco</th><th>Numa aula do módulo de 100 quilos</th><th>Que buraco fecha</th></tr></thead>
 <tbody>
 <tr><td>Preparação<br><span class="num note">10 min</span></td><td>Cumprimento e um valor do dia (respeitar o parceiro). Movimentos-base: rolamentos, queda para trás, fuga de quadril, ponte e levantada técnica. Depois, <b>rodada livre de revisão</b> (5 min): em dupla e sem resistência, cada um repete o fluxo da aula anterior (guarda fechada → tesoura → montada).</td><td>Os movimentos-base ganham lugar fixo e o corpo chega pronto. A revisão traz de volta o fluxo de ontem antes do conteúdo novo.</td></tr>
 <tr><td>Técnica em pé<br><span class="num note">10 min</span></td><td>Quebra de pegada: soltar a gola e a manga. Pedro e Júlia fazem a mesma técnica, cada um no seu ritmo.</td><td>O jogo em pé deixa de ser esquecido: entra em toda aula, mesmo quando o módulo é de chão.</td></tr>
@@ -219,35 +216,6 @@ a{color:var(--blue)}
 <dt>Fechamento</dt><dd>Bloco final de volta à calma, cumprimento e recado do dia.</dd>
 <dt>Módulo</dt><dd>Conjunto de semanas do ano com uma posição como tema.</dd>
 </dl>
-</section>
-
-<!-- CHECK -->
-<section>
-<div class="sh" style="--c:var(--teal)"><i><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3M12 17h.01"/></svg></i>Confira</div>
-
-<div class="q"><p>Ontem o fluxo foi 100 quilos → montada → armlock. O que a dupla faz hoje na rodada livre da preparação, e o que faz no bloco de chão?</p>
-<button data-r="0">Repete o armlock de ontem durante os 20 min de chão.</button>
-<button data-r="1">Na rodada livre revisa o fluxo de ontem; no chão aprende o fundamento, a técnica e a conexão de hoje.</button>
-<button data-r="0">Pula a revisão e vai direto para a luta.</button>
-<div class="why">A revisão fica na preparação, sem resistência. O bloco de chão é sempre conteúdo novo nos três pilares, terminando num fluxo que será revisado amanhã.</div></div>
-
-<div class="q"><p>Num dia corrido do módulo 3, o professor pensa em cortar a técnica em pé (sprawl) porque “o tema é montada”. O que se perde?</p>
-<button data-r="0">Nada: técnica em pé só importa no módulo 5, de quedas.</button>
-<button data-r="1">O único momento da semana em que a turma treina em pé, e as quedas e defesas são cobradas no exame.</button>
-<button data-r="0">Só o aquecimento, que pode ser feito no específico.</button>
-<div class="why">A técnica em pé tem bloco próprio justamente para não sumir nos módulos de chão. Cortá-la recria o quarto buraco da aula sem estrutura.</div></div>
-
-<div class="q"><p>No específico, a Júlia (14 anos) quer vencer a rodada contra o Pedro (11 anos) com um armlock aplicado com força. O que a regra diz?</p>
-<button data-r="0">Pode: quem tem 13 anos ou mais pode finalizar com força.</button>
-<button data-r="1">Não: com 10 a 12 anos a finalização vale ao chegar na posição, sem pressão; e a dupla devia ser de tamanho parecido.</button>
-<button data-r="0">O professor decide na hora, conforme o tamanho dos dois.</button>
-<div class="why">A regra de vitória é fixa e protege o mais novo. Decidir na hora volta à luta sem regra, e duplas por tamanho e idade parecidos evitam o “maior ganha”.</div></div>
-
-<div class="q"><p>Por que o específico vem depois da técnica no chão, e não antes?</p>
-<button data-r="0">Porque as crianças ficam cansadas e precisam lutar enquanto têm energia.</button>
-<button data-r="1">Porque o específico testa contra resistência a técnica que acabou de ser aprendida com parceiro colaborativo.</button>
-<button data-r="0">Tanto faz a ordem, desde que os dois blocos aconteçam.</button>
-<div class="why">A ordem sobe a escada de oposição: sem parceiro → parceiro colabora → parceiro resiste com regra. Invertida, a criança luta sem ter a ferramenta.</div></div>
 </section>
 
 <!-- SOURCES -->
