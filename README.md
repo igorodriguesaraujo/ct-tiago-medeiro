@@ -10,6 +10,8 @@ A home com todos os links fica em [`docs/index.html`](docs/index.html) e é publ
 |---|---|
 | Metodologia Kids 2027 | [Google Doc](https://docs.google.com/document/d/18yrCNaNTNijR6qF8z6s6-0Tx8x44LKvvnSqnLzchXhw/edit) |
 | Estrutura da aula kids | [`docs/aulas/estrutura-aula-kids/`](docs/aulas/estrutura-aula-kids/index.html) |
+| Currículo de faixa branca (conteúdo do exame) | [`docs/curriculos/faixa-branca/`](docs/curriculos/faixa-branca/index.html) |
+| Exame prático de faixa branca (sugestão) | [`docs/curriculos/faixa-branca/exame/`](docs/curriculos/faixa-branca/exame/index.html) |
 | Módulo 1 · Guarda fechada: cronograma dia a dia | [`docs/modulos/guarda-fechada/cronograma/`](docs/modulos/guarda-fechada/cronograma/index.html) |
 | Módulo 1 · Guarda fechada: os três pilares | [`docs/modulos/guarda-fechada/plano/`](docs/modulos/guarda-fechada/plano/index.html) |
 | Módulo 1 · Guarda fechada: plano aula a aula | [Google Doc](https://docs.google.com/document/d/14hDQUhl6LTqN9rJzYMiat3vXqjNkY4IPd8kagLJumRM/edit) |
@@ -20,6 +22,7 @@ A home com todos os links fica em [`docs/index.html`](docs/index.html) e é publ
 docs/                      site (GitHub Pages)
   index.html               home com os links
   aulas/<tema>/            lições sobre a metodologia
+  curriculos/<faixa>/      conteúdo obrigatório do exame por faixa
   modulos/<modulo>/<peca>/ lições de cada módulo (plano, cronograma)
 skills/lesson/             skill que gera as lições (SKILL.md e STYLE.md)
 ```
